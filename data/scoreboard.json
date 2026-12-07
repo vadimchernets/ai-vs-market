@@ -319,8 +319,8 @@
   },
   {
    "seat": "lechat",
-   "name": "Le Chat",
-   "model": "Mistral",
+   "name": "Mistral",
+   "model": "Mistral Large / Medium · Think",
    "side": "EU",
    "since": "2026-12-07",
    "n": 0,
