@@ -28,7 +28,7 @@ virtual $100,000 portfolio.
 | China · **DeepSeek** | DeepSeek V4.1 | 2026-10-19 | 52.3% (148/283) | 0.244 | −26% | −8.7% | −3.4 |
 | US · **Nemotron** | Nemotron 3 Ultra | 2026-10-23 | 48.6% (137/282) | 0.258 | −49% | −8.7% | −3.5 |
 | US · **Amazon Nova** | Amazon Nova | 2026-10-27 | 51.0% (130/255) | 0.257 | −33% | −11.5% | −6.3 |
-| Europe · **Mistral** | Mistral Large / Medium · Think | 2026-12-07 | — | — | — | — | — |
+| Europe · **Mistral** | Mistral Large 4 or Medium 3.5 | 2026-12-07 | — | — | — | — | — |
 | **AI Council (consensus)** | all AIs | 2026-10-16 | 54.0% | 0.246 | −18% | −5.1% | +0.1 |
 | **Crowd** | Polymarket, Kalshi | | 71.9% (n=153) | — | 0% | — | — |
 | **S&P 500** | buy and hold | 2026-10-19 | — | — | — | −5.2% | 0 |

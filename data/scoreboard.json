@@ -320,7 +320,7 @@
   {
    "seat": "lechat",
    "name": "Mistral",
-   "model": "Mistral Large / Medium · Think",
+   "model": "Mistral Large 4 or Medium 3.5",
    "side": "EU",
    "since": "2026-12-07",
    "n": 0,
