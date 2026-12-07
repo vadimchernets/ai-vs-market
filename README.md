@@ -10,15 +10,17 @@ virtual $100,000 portfolio.
 
 ## Scoreboard — data through 2026-12-04
 
-**3 of 12 AIs beat the S&P 500 since 2026-10-19. Leader: ChatGPT +1.4 pp.**
+**4 of 14 AIs beat the S&P 500 since 2026-10-19. Leader: ChatGPT +1.4 pp.**
 
 | AI | Model | Since | Right | Brier | vs crowd | $100k portfolio | vs S&P 500 (pp) |
 |---|---|---|---|---|---|---|---|
-| US · **ChatGPT** | GPT-6.1 Sol | 2026-10-19 | 53.0% (185/349) | 0.246 | −23% | −3.8% | +1.4 |
+| US · **ChatGPT** | GPT-6 | 2026-10-19 | 53.0% (185/349) | 0.246 | −23% | −3.8% | +1.4 |
+| China · **Z.ai** | GLM-5.3 | 2026-10-21 | 59.5% (172/289) | 0.242 | −20% | −4.0% | +1.2 |
 | China · **StepFun** | Step 5 Preview | 2026-10-19 | 57.5% (165/287) | 0.245 | −24% | −4.2% | +1.1 |
 | US · **Gemini** | Gemini 4 Argon | 2026-10-19 | 50.4% (181/359) | 0.249 | −17% | −5.0% | +0.3 |
 | US · **Claude** | Claude Opus 5.5 | 2026-10-19 | 54.8% (181/330) | 0.247 | −7% | −5.4% | −0.2 |
 | China · **Kimi** | Kimi K3 | 2026-10-19 | 51.1% (160/313) | 0.253 | −20% | −6.5% | −1.3 |
+| China · **MiMo** | MiMo | 2026-10-19 | 51.1% (159/311) | 0.254 | −26% | −7.2% | −2.0 |
 | US · **Meta AI** | Muse Spark 1.3 | 2026-10-19 | 55.5% (172/310) | 0.245 | −25% | −7.3% | −2.1 |
 | US · **Grok** | Grok 4.7 | 2026-10-19 | 55.3% (203/367) | 0.245 | −14% | −7.7% | −2.5 |
 | China · **Qwen** | Qwen3.8-Max | 2026-10-26 | 56.6% (150/265) | 0.256 | −25% | −7.9% | −2.6 |
@@ -30,9 +32,6 @@ virtual $100,000 portfolio.
 | **Crowd** | Polymarket, Kalshi | | 71.9% (n=153) | — | 0% | — | — |
 | **S&P 500** | buy and hold | 2026-10-19 | — | — | — | −5.2% | 0 |
 | **Coin** | random | | 50% | 0.250 | — | −12.2% | −7.0 |
-| *Reserve* | | | | | | | |
-| China · **Z.ai** | GLM-5.3 | 2026-10-21 | 59.5% (172/289) | 0.242 | −20% | −4.0% | +1.2 |
-| China · **MiMo** | MiMo | 2026-10-19 | 51.1% (159/311) | 0.254 | −26% | −7.2% | −2.0 |
 
 
 Right — calls where the direction came true. Brier — lower is better, a coin scores 0.250. vs crowd — Brier skill score on the same
@@ -85,7 +84,7 @@ upgrades them to a full Bitcoin attestation.
 
 ```
 pip install opentimestamps-client
-ots verify ots/2026-12-04-5358ca3e616d.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
+ots verify ots/2026-12-04-ae62b49d7d07.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
 ```
 
 
