@@ -34,7 +34,7 @@
  },
  "headline": {
   "beat": 4,
-  "of": 14,
+  "of": 15,
   "leader": "chatgpt",
   "leader_name": "ChatGPT",
   "leader_pp": 1.396
@@ -315,6 +315,25 @@
    "week_pf_pct": -0.79,
    "week_hits": 25,
    "week_n": 49,
+   "group": "main"
+  },
+  {
+   "seat": "lechat",
+   "name": "Le Chat",
+   "model": "Mistral",
+   "side": "EU",
+   "since": "2026-12-07",
+   "n": 0,
+   "right_pct": null,
+   "hits": 0,
+   "brier": null,
+   "crowd_bss": null,
+   "crowd_n": null,
+   "portfolio_pct": null,
+   "vs_sp500_pp": null,
+   "week_pf_pct": null,
+   "week_hits": 0,
+   "week_n": 0,
    "group": "main"
   }
  ],

@@ -1,6 +1,6 @@
 # AI vs Market — open data of a live, hash-sealed forecasting league
 
-Every weekday before the New York open, leading AIs from the US and China (ChatGPT, Claude, Gemini, Grok, DeepSeek, Qwen, Kimi and more)
+Every weekday before the New York open, leading AIs from the US, China and Europe (ChatGPT, Claude, Gemini, Grok, DeepSeek, Qwen, Kimi, Le Chat and more)
 forecast 12 markets — S&P 500, Nasdaq 100, Dow, chips, 10-year Treasury, dollar, gold, oil (WTI, Brent), copper, VIX and Bitcoin —
 on 1-day, 1-week and 1-month horizons, with web search. Each forecast is sealed into a hash-chained log before the open and scored
 after the close against the market, the prediction-market crowd (Polymarket, Kalshi), the S&P 500 and a coin. Every AI also runs a
@@ -10,7 +10,7 @@ virtual $100,000 portfolio.
 
 ## Scoreboard — data through 2026-12-04
 
-**4 of 14 AIs beat the S&P 500 since 2026-10-19. Leader: ChatGPT +1.4 pp.**
+**4 of 15 AIs beat the S&P 500 since 2026-10-19. Leader: ChatGPT +1.4 pp.**
 
 | AI | Model | Since | Right | Brier | vs crowd | $100k portfolio | vs S&P 500 (pp) |
 |---|---|---|---|---|---|---|---|
@@ -28,6 +28,7 @@ virtual $100,000 portfolio.
 | China · **DeepSeek** | DeepSeek V4.1 | 2026-10-19 | 52.3% (148/283) | 0.244 | −26% | −8.7% | −3.4 |
 | US · **Nemotron** | Nemotron 3 Ultra | 2026-10-23 | 48.6% (137/282) | 0.258 | −49% | −8.7% | −3.5 |
 | US · **Amazon Nova** | Amazon Nova | 2026-10-27 | 51.0% (130/255) | 0.257 | −33% | −11.5% | −6.3 |
+| Europe · **Le Chat** | Mistral | 2026-12-07 | — | — | — | — | — |
 | **AI Council (consensus)** | all AIs | 2026-10-16 | 54.0% | 0.246 | −18% | −5.1% | +0.1 |
 | **Crowd** | Polymarket, Kalshi | | 71.9% (n=153) | — | 0% | — | — |
 | **S&P 500** | buy and hold | 2026-10-19 | — | — | — | −5.2% | 0 |
