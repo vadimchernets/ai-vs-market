@@ -27,7 +27,10 @@
   "right_pct": 71.9,
   "council_right_pct": 69.3,
   "n": 153,
-  "venues": "Polymarket, Kalshi"
+  "venues": "Polymarket, Kalshi",
+  "brier": 0.190643,
+  "council_brier_same": 0.214416,
+  "brier_n": 114
  },
  "headline": {
   "beat": 4,
