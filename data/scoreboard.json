@@ -3,10 +3,10 @@
  "kind": "ai-vs-market-scoreboard",
  "license": "CC BY 4.0",
  "source": "https://polyhelper.ai/trends/api/v1/",
- "generated_at": "2026-12-07T04:27:09Z",
+ "generated_at": "2026-12-06T21:31:14Z",
  "data_through_session": "2026-12-04",
  "history_start": "2026-10-16",
- "runs": 52,
+ "runs": 51,
  "scored_sessions": 34,
  "portfolio_from": "2026-10-19",
  "portfolio_to": "2026-12-04",
@@ -30,8 +30,8 @@
   "venues": "Polymarket, Kalshi"
  },
  "headline": {
-  "beat": 4,
-  "of": 14,
+  "beat": 3,
+  "of": 12,
   "leader": "chatgpt",
   "leader_name": "ChatGPT",
   "leader_pp": 1.396
@@ -43,15 +43,15 @@
   "council_pct": 0.47
  },
  "chain": {
-  "lines": 665,
-  "head_link": "a40ffee7d832936319c928868f33caf1fb375062a7ed7e05234df9c7d97a309a",
-  "book_sha256": "9168abccda2c81e16f00563f95667ab702828ffe0fee9550ccc4c623ac96ff11"
+  "lines": 2252,
+  "head_link": "5358ca3e616dfbb60b6422e1e8d3896c9cd1985ae36a09f58f69c2f62485d7f5",
+  "book_sha256": "6de62327a4840a16ab06fd591d9522aa79edb5810398959be6dd40118b200d73"
  },
  "rows": [
   {
    "seat": "chatgpt",
    "name": "ChatGPT",
-   "model": "GPT-6",
+   "model": "GPT-6.1 Sol",
    "side": "US",
    "since": "2026-10-19",
    "n": 349,
@@ -84,7 +84,7 @@
    "week_pf_pct": 0.27,
    "week_hits": 8,
    "week_n": 11,
-   "group": "main"
+   "group": "reserve"
   },
   {
    "seat": "stepfun",
@@ -179,7 +179,7 @@
    "week_pf_pct": -0.61,
    "week_hits": 0,
    "week_n": 0,
-   "group": "main"
+   "group": "reserve"
   },
   {
    "seat": "meta",

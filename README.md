@@ -10,17 +10,15 @@ virtual $100,000 portfolio.
 
 ## Scoreboard — data through 2026-12-04
 
-**4 of 14 AIs beat the S&P 500 since 2026-10-19. Leader: ChatGPT +1.4 pp.**
+**3 of 12 AIs beat the S&P 500 since 2026-10-19. Leader: ChatGPT +1.4 pp.**
 
 | AI | Model | Since | Right | Brier | vs crowd | $100k portfolio | vs S&P 500 (pp) |
 |---|---|---|---|---|---|---|---|
-| US · **ChatGPT** | GPT-6 | 2026-10-19 | 53.0% (185/349) | 0.246 | −23% | −3.8% | +1.4 |
-| China · **Z.ai** | GLM-5.3 | 2026-10-21 | 59.5% (172/289) | 0.242 | −20% | −4.0% | +1.2 |
+| US · **ChatGPT** | GPT-6.1 Sol | 2026-10-19 | 53.0% (185/349) | 0.246 | −23% | −3.8% | +1.4 |
 | China · **StepFun** | Step 5 Preview | 2026-10-19 | 57.5% (165/287) | 0.245 | −24% | −4.2% | +1.1 |
 | US · **Gemini** | Gemini 4 Argon | 2026-10-19 | 50.4% (181/359) | 0.249 | −17% | −5.0% | +0.3 |
 | US · **Claude** | Claude Opus 5.5 | 2026-10-19 | 54.8% (181/330) | 0.247 | −7% | −5.4% | −0.2 |
 | China · **Kimi** | Kimi K3 | 2026-10-19 | 51.1% (160/313) | 0.253 | −20% | −6.5% | −1.3 |
-| China · **MiMo** | MiMo | 2026-10-19 | 51.1% (159/311) | 0.254 | −26% | −7.2% | −2.0 |
 | US · **Meta AI** | Muse Spark 1.3 | 2026-10-19 | 55.5% (172/310) | 0.245 | −25% | −7.3% | −2.1 |
 | US · **Grok** | Grok 4.7 | 2026-10-19 | 55.3% (203/367) | 0.245 | −14% | −7.7% | −2.5 |
 | China · **Qwen** | Qwen3.8-Max | 2026-10-26 | 56.6% (150/265) | 0.256 | −25% | −7.9% | −2.6 |
@@ -32,6 +30,9 @@ virtual $100,000 portfolio.
 | **Crowd** | Polymarket, Kalshi | | 71.9% (n=153) | — | 0% | — | — |
 | **S&P 500** | buy and hold | 2026-10-19 | — | — | — | −5.2% | 0 |
 | **Coin** | random | | 50% | 0.250 | — | −12.2% | −7.0 |
+| *Reserve* | | | | | | | |
+| China · **Z.ai** | GLM-5.3 | 2026-10-21 | 59.5% (172/289) | 0.242 | −20% | −4.0% | +1.2 |
+| China · **MiMo** | MiMo | 2026-10-19 | 51.1% (159/311) | 0.254 | −26% | −7.2% | −2.0 |
 
 
 Right — calls where the direction came true. Brier — lower is better, a coin scores 0.250. vs crowd — Brier skill score on the same
@@ -44,9 +45,10 @@ Polymarket and Kalshi questions (above 0 beats the crowd). Portfolio — virtual
 |---|---|
 | `data/scoreboard.json` | the scoreboard above, exactly as the live page shows it |
 | `data/forecasts.csv` | one row per sealed forecast cell: AI, model version, market, horizon, action, probability of up, reference price, close, outcome, and the hash of its log line (`line`, `line_link`) |
-| `data/chain-head.json` | the head of the hash chain: number of lines, last hash, sha256 of the whole log |
-| `book/council-book.part-*.jsonl` | the hash-chained log of the sealed answers, one JSON object per line (every AI's calls, views, portfolio) |
-| `verify.py` | checks the whole chain and every CSV row against it: hash of each answer line, its seal and the head (Python standard library only) |
+| `data/chain-head.json` | the head of the hash chain: number of records, last hash, sha256 of the published log |
+| `book/council-book.part-*.jsonl` | the original hash-chained log, one JSON object per line: the sealed answers in full (every AI's calls, views, portfolio); journal records that do not belong to the forecasts are represented only by their hash |
+| `score.py` | recomputes Right %, Brier and the number of scored calls of every AI from `data/forecasts.csv` and prints them next to `data/scoreboard.json` |
+| `verify.py` | checks the whole chain up to the Bitcoin-stamped head and every CSV row against it: hash of each answer line, its seal and the head (Python standard library only) |
 | `ots/` | daily OpenTimestamps (Bitcoin) stamps of the chain head |
 | `prompts/` | the exact prompt of every run and a description of the inputs each AI receives |
 
@@ -61,14 +63,15 @@ the reference price.
 git clone https://github.com/vadimchernets/ai-vs-market && cd ai-vs-market && python3 verify.py
 ```
 
-`book/` is a hash chain of the sealed answers. Each line carries its `seal` (the seal of that answer), `prev` (the hash of the
-line before it) and `link`:
+`book/` is the original hash chain, record by record, up to the head that is stamped in Bitcoin. Each answer line carries its `seal`
+(the seal of that answer), `prev` (the hash of the record before it) and `link`. Records of the journal that do not belong to the
+forecasts are represented only by their hash: `{"n", "prev", "digest"}`. For an answer line:
 
 ```
 link = sha256( json.dumps(line_without_link, sort_keys=True, ensure_ascii=False).encode("utf-8") )
 ```
 
-`verify.py` recomputes every `link`, follows `prev` from the first line to the last, compares the last `link` with
+`verify.py` recomputes every answer `link`, follows `prev` through every record from the first to the last, compares the last `link` with
 `data/chain-head.json`, and checks that every row of `data/forecasts.csv` points (`line`) to an answer whose `link` is `line_link`
 and whose `seal` is `line_seal`. Change one character anywhere in the past and every later `link` breaks. The head is also
 stamped in Bitcoin (below) and every day's commit of this repository is a second, independent timestamp.
@@ -82,7 +85,7 @@ upgrades them to a full Bitcoin attestation.
 
 ```
 pip install opentimestamps-client
-ots verify ots/2026-12-04-a40ffee7d832.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
+ots verify ots/2026-12-04-5358ca3e616d.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
 ```
 
 

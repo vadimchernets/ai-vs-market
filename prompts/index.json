@@ -253,10 +253,5 @@
   "run_id": "2026-12-05-btc",
   "ask_sha256": "22f7e924d5bf59b0c2f90ba03732861f17b4a4bff9f5d2df0a197a319d2e7468",
   "sealed_at": "2026-12-05T19:49:52Z"
- },
- {
-  "run_id": "2026-12-06-radar",
-  "ask_sha256": "6f1e3a981563cc989dc01b452ea9506b113d70d605d659b7deb577e54f78e9f0",
-  "sealed_at": "2026-12-06T23:28:12Z"
  }
 ]
