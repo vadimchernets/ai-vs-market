@@ -1,0 +1,262 @@
+[
+ {
+  "run_id": "2026-10-16-eve",
+  "ask_sha256": "11609dd072ad4152456e4ffedfee014224ed6e2d080ef63ff98ed28796ce7e23",
+  "sealed_at": "2026-10-17T02:30:18Z"
+ },
+ {
+  "run_id": "2026-10-17-btc",
+  "ask_sha256": "1d017af38473d94e1f63db9a004f29f64f40eb077cc951c07c85b578a3cba0f2",
+  "sealed_at": "2026-10-17T14:22:48Z"
+ },
+ {
+  "run_id": "2026-10-18-radar",
+  "ask_sha256": "61b7a1d2b7113950242b33adbe88f7665c874cb1dcd8a21b34e68132fd56601d",
+  "sealed_at": "2026-10-18T22:26:49Z"
+ },
+ {
+  "run_id": "2026-10-19-am",
+  "ask_sha256": "02577f9c8dee9864f6604b4f2ee04a070a5ea8efed1f0e33a031bee8dae7b6a5",
+  "sealed_at": "2026-10-19T13:24:17Z"
+ },
+ {
+  "run_id": "2026-10-20-am",
+  "ask_sha256": "77d3c627c7c69d2f6e740ccd89113872b1ac08053554a4651bc2d3064b4e6f07",
+  "sealed_at": "2026-10-20T13:00:25Z"
+ },
+ {
+  "run_id": "2026-10-21-am",
+  "ask_sha256": "29b07ea9e46ffe36f149dc16e604024e7074ab9c2724e79778e00fd64e78de63",
+  "sealed_at": "2026-10-21T13:00:19Z"
+ },
+ {
+  "run_id": "2026-10-22-am",
+  "ask_sha256": "57f6f95c1869730955e15f19e7a1d0a629295cd3843e6c02b288d4880614b88a",
+  "sealed_at": "2026-10-22T13:00:16Z"
+ },
+ {
+  "run_id": "2026-10-23-am",
+  "ask_sha256": "83e37fde14c5fc75d47a0ffb298cd9081998085eccf2f614f70d050d476599d0",
+  "sealed_at": "2026-10-23T13:00:15Z"
+ },
+ {
+  "run_id": "2026-10-24-btc",
+  "ask_sha256": "12467acaa7c070406b7a60669dce4278605750f2fdffe820ed2e0cf1b7757468",
+  "sealed_at": "2026-10-24T14:22:59Z"
+ },
+ {
+  "run_id": "2026-10-25-radar",
+  "ask_sha256": "5a984e92794abecb0aaf6ae27379f1c29cf1e9a8ddbf1d5e644e6e352031ba89",
+  "sealed_at": "2026-10-25T22:25:45Z"
+ },
+ {
+  "run_id": "2026-10-26-am",
+  "ask_sha256": "bb8b5b2e71eb3dad2d791fa847cb9d5bfab072b509ad20799a6d9eeb8f71875c",
+  "sealed_at": "2026-10-26T12:16:30Z"
+ },
+ {
+  "run_id": "2026-10-27-am",
+  "ask_sha256": "9542470f1dd9b13732302b01e421ee0ae3e3b3d8fe2a5ba79b41a39ce35dface",
+  "sealed_at": "2026-10-27T12:15:31Z"
+ },
+ {
+  "run_id": "2026-10-28-am",
+  "ask_sha256": "81c26a243d6f746efacd2b92bd45a07442f5e3578a0549e8a64fb7aae50e8c99",
+  "sealed_at": "2026-10-28T13:00:17Z"
+ },
+ {
+  "run_id": "2026-10-29-am",
+  "ask_sha256": "b489a254008377b28e7909804ed10ec990363168ae7307a300b7ce485c833fd0",
+  "sealed_at": "2026-10-29T13:00:13Z"
+ },
+ {
+  "run_id": "2026-10-30-am",
+  "ask_sha256": "1c57aa18e863affe5ea5a67fd91d5271790bd9512cc7effd6a16f0f6f82576e4",
+  "sealed_at": "2026-10-30T13:00:17Z"
+ },
+ {
+  "run_id": "2026-10-31-btc",
+  "ask_sha256": "cd12bcc46e46e3dbe7e3c6cb6ee53bb0f841aab70a8b2abd8d147b8d0bc90e4c",
+  "sealed_at": "2026-10-31T14:22:32Z"
+ },
+ {
+  "run_id": "2026-11-01-radar",
+  "ask_sha256": "be081b940ee10fc24b5c26c75354545b26487427ede4eff0202fe6497366393b",
+  "sealed_at": "2026-11-01T23:26:01Z"
+ },
+ {
+  "run_id": "2026-11-02-am",
+  "ask_sha256": "616038f8984d82bb062ff7ff21eb25d1069fd40006557fab985b4f53e0ce3f92",
+  "sealed_at": "2026-11-02T14:00:27Z"
+ },
+ {
+  "run_id": "2026-11-03-am",
+  "ask_sha256": "277d3ca0d263b4d8feb72ecb261c252815dd3592bb94979756b35a0e6a01e14c",
+  "sealed_at": "2026-11-03T14:00:16Z"
+ },
+ {
+  "run_id": "2026-11-04-am",
+  "ask_sha256": "0800c2b7b111d88f87723260098b692908ed7fa03e5c763502a8d229d9cd7b08",
+  "sealed_at": "2026-11-04T14:00:31Z"
+ },
+ {
+  "run_id": "2026-11-05-am",
+  "ask_sha256": "0683661773f97be524955d7dab9457496f857770e3850b28367e8252795ad01a",
+  "sealed_at": "2026-11-05T14:00:15Z"
+ },
+ {
+  "run_id": "2026-11-06-am",
+  "ask_sha256": "6e6572278f756ff9c87921c77f3c89ddc7911ce4c31093016170bd4e1f67dd41",
+  "sealed_at": "2026-11-06T14:00:18Z"
+ },
+ {
+  "run_id": "2026-11-07-btc",
+  "ask_sha256": "933f08437c67bd87db075d34fd089ca2007f74d57b6afdea3a7f33aa0aadf575",
+  "sealed_at": "2026-11-07T15:23:12Z"
+ },
+ {
+  "run_id": "2026-11-08-radar",
+  "ask_sha256": "59f233c8a47c1048befcf49364c9c537e11e67f9e0b9d2c387ef67b028e593e6",
+  "sealed_at": "2026-11-08T23:29:43Z"
+ },
+ {
+  "run_id": "2026-11-09-am",
+  "ask_sha256": "a6dcbbf5aec92871504bf21a93ff2b4f5263eacabdda3ac11b1dbefb4c47a538",
+  "sealed_at": "2026-11-09T14:00:49Z"
+ },
+ {
+  "run_id": "2026-11-10-am",
+  "ask_sha256": "3ec202443d62e26e96884784e82dd0dd2e440482340cb88e1b799c20306e61f2",
+  "sealed_at": "2026-11-10T14:00:18Z"
+ },
+ {
+  "run_id": "2026-11-11-am",
+  "ask_sha256": "eb462d604fc023f4929be628e81b72dbaeeedf8d8676bba531729dafb3efb5c0",
+  "sealed_at": "2026-11-11T14:03:57Z"
+ },
+ {
+  "run_id": "2026-11-12-am",
+  "ask_sha256": "eb661d2be464a5efbfe370dcf6884ea06946ff312b89d672c0e4e6d5fc64fe6d",
+  "sealed_at": "2026-11-12T14:08:30Z"
+ },
+ {
+  "run_id": "2026-11-13-am",
+  "ask_sha256": "d390d8487587903b14b7da3c5ca110a058963bdf259190e74422dab8380483d7",
+  "sealed_at": "2026-11-13T14:07:53Z"
+ },
+ {
+  "run_id": "2026-11-14-btc",
+  "ask_sha256": "307c4f3c5ffbbfd01e3ab399dd0806f2680d2e70bd39e97fe74603a219143231",
+  "sealed_at": "2026-11-14T15:34:02Z"
+ },
+ {
+  "run_id": "2026-11-15-radar",
+  "ask_sha256": "94f85356719541588a42f12eaf9b97764df636876b4e0bc4a678ddf6dcf78ef4",
+  "sealed_at": "2026-11-15T23:29:05Z"
+ },
+ {
+  "run_id": "2026-11-16-am",
+  "ask_sha256": "87ae2e857689876832ecfba24cb13f72b0b0331873ff612711685eef1cf7d82f",
+  "sealed_at": "2026-11-16T14:03:04Z"
+ },
+ {
+  "run_id": "2026-11-17-am",
+  "ask_sha256": "21cb96591a6a879b8c78fb464a6f8f8e2774fcdb96a2d47d392da8cf3840be74",
+  "sealed_at": "2026-11-17T14:03:10Z"
+ },
+ {
+  "run_id": "2026-11-18-am",
+  "ask_sha256": "07bb8bb3fd2c054fb15799fe7a0ce7f4b35bffe703ca442d9c6ab8128c7e0b83",
+  "sealed_at": "2026-11-18T14:05:11Z"
+ },
+ {
+  "run_id": "2026-11-19-am",
+  "ask_sha256": "30e17af0d8ad686c1b88f084b14a4b7478ad3bfa6fc9adce8828ddc815d136b8",
+  "sealed_at": "2026-11-19T14:05:46Z"
+ },
+ {
+  "run_id": "2026-11-20-am",
+  "ask_sha256": "a656589f4e9ad605756cf813c4c0950d98e1f7dea36cb398004933aea50e2b55",
+  "sealed_at": "2026-11-20T14:03:39Z"
+ },
+ {
+  "run_id": "2026-11-21-btc",
+  "ask_sha256": "a7f84ac38e0f0233937b220b7fbc0698ffe72bad3fea5f0b86a9cd89ac228e99",
+  "sealed_at": "2026-11-21T15:25:32Z"
+ },
+ {
+  "run_id": "2026-11-22-radar",
+  "ask_sha256": "0cfb4829bf00d871c440a679653b47a54af3c572742a3ef2b80f70a998aceca0",
+  "sealed_at": "2026-11-22T23:29:08Z"
+ },
+ {
+  "run_id": "2026-11-23-am",
+  "ask_sha256": "44ab61da24cba29fb2755b0fb198b35a69434a2d79a5afdb80bd989fc05c8974",
+  "sealed_at": "2026-11-23T14:02:54Z"
+ },
+ {
+  "run_id": "2026-11-24-am",
+  "ask_sha256": "d1468fd6781a1250cf2e13d091dc22fcac6789b72ce75ecf8c21cf08b60c4436",
+  "sealed_at": "2026-11-24T14:04:06Z"
+ },
+ {
+  "run_id": "2026-11-25-am",
+  "ask_sha256": "db1477901b223305e27df091f7d0caae7a1d971a4b7ad523c6e6c230d92e6b2a",
+  "sealed_at": "2026-11-25T14:08:12Z"
+ },
+ {
+  "run_id": "2026-11-26-am",
+  "ask_sha256": "8085fb2a09431c45c744e849382e82b98660d3ad8bdaaf5f325dfed68efa43a5",
+  "sealed_at": "2026-11-26T14:05:53Z"
+ },
+ {
+  "run_id": "2026-11-27-am",
+  "ask_sha256": "2b2ae48f2238ff612ad3e68490644e952ce1c824a4c9ee44a64cc03bdc71b21b",
+  "sealed_at": "2026-11-27T14:05:17Z"
+ },
+ {
+  "run_id": "2026-11-28-btc",
+  "ask_sha256": "21a2c3d840298aaff37378a674c229c83ac430b79917956626565ae498599bc2",
+  "sealed_at": "2026-11-28T15:31:58Z"
+ },
+ {
+  "run_id": "2026-11-29-radar",
+  "ask_sha256": "c5ae8a030b9bd378ff9c0a48f1cbbe4f3c62987a027babcad75bb74c71b92933",
+  "sealed_at": "2026-11-29T23:34:14Z"
+ },
+ {
+  "run_id": "2026-11-30-am",
+  "ask_sha256": "5b7657c8a6923e174e801a30a5c7794235ff2c77889f5f1cf28dc66fb0ff8bd0",
+  "sealed_at": "2026-11-30T14:02:16Z"
+ },
+ {
+  "run_id": "2026-12-01-am",
+  "ask_sha256": "d142ba274f0cf0551f962e49d75596a842ede5c1f568b738e24ccceb49b5ff59",
+  "sealed_at": "2026-12-01T14:03:08Z"
+ },
+ {
+  "run_id": "2026-12-02-am",
+  "ask_sha256": "c781272b5203e9ba2e458fa527ae3d00586319078aedfb94ed74d08efc353ac4",
+  "sealed_at": "2026-12-02T14:08:21Z"
+ },
+ {
+  "run_id": "2026-12-03-am",
+  "ask_sha256": "fe80f99319f1a2040fd43bb3a3784f776cb1e0be9ee944dc89f03b82db14204f",
+  "sealed_at": "2026-12-03T14:08:48Z"
+ },
+ {
+  "run_id": "2026-12-04-am",
+  "ask_sha256": "650b58b8c0f2fe4b2346fafb82a1e21dcfff22d372c34078b2c101f40a6c73da",
+  "sealed_at": "2026-12-04T14:04:10Z"
+ },
+ {
+  "run_id": "2026-12-05-btc",
+  "ask_sha256": "22f7e924d5bf59b0c2f90ba03732861f17b4a4bff9f5d2df0a197a319d2e7468",
+  "sealed_at": "2026-12-05T19:49:52Z"
+ },
+ {
+  "run_id": "2026-12-06-radar",
+  "ask_sha256": "6f1e3a981563cc989dc01b452ea9506b113d70d605d659b7deb577e54f78e9f0",
+  "sealed_at": "2026-12-06T23:28:12Z"
+ }
+]
