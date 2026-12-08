@@ -258,5 +258,10 @@
   "run_id": "2026-12-06-radar",
   "ask_sha256": "6f1e3a981563cc989dc01b452ea9506b113d70d605d659b7deb577e54f78e9f0",
   "sealed_at": "2026-12-06T23:28:12Z"
+ },
+ {
+  "run_id": "2026-12-07-am",
+  "ask_sha256": "c65ea920bad1c5f3c36b0ac439ab8b4091c03fd97329466bc4d40231f49ef591",
+  "sealed_at": "2026-12-07T14:02:32Z"
  }
 ]
