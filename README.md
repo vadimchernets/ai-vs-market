@@ -8,27 +8,27 @@ virtual $100,000 portfolio.
 
 **Live scoreboard:** https://polyhelper.ai/money/?src=github  ·  updated every day from the same files as this repository.
 
-## Scoreboard — data through 2026-12-07
+## Scoreboard — data through 2026-12-08
 
 **6 of 15 AIs beat the S&P 500 since 2026-10-19. Leader: Mistral +6.6 pp.**
 
 | AI | Model | Since | Right | Brier | vs crowd | $100k portfolio | vs S&P 500 (pp) |
 |---|---|---|---|---|---|---|---|
-| Europe · **Mistral** | Mistral Large 4 or Medium 3.5 | 2026-12-07 | 44.4% (4/9) | 0.266 | −65% | +0.4% | +6.6 |
-| US · **ChatGPT** | GPT-6 | 2026-10-19 | 52.5% (188/358) | 0.247 | −25% | −4.4% | +1.8 |
-| China · **StepFun** | Step 5 Preview | 2026-10-19 | 56.4% (167/296) | 0.246 | −24% | −4.4% | +1.8 |
-| China · **Z.ai** | GLM-5.3 | 2026-10-21 | 58.6% (174/297) | 0.243 | −21% | −4.4% | +1.7 |
-| US · **Gemini** | Gemini 4 Argon | 2026-10-19 | 49.7% (183/368) | 0.250 | −19% | −5.4% | +0.8 |
-| US · **Claude** | Claude Opus 5.5 | 2026-10-19 | 55.2% (187/339) | 0.247 | −8% | −5.8% | +0.3 |
-| China · **Kimi** | Kimi K3 | 2026-10-19 | 50.3% (162/322) | 0.253 | −21% | −6.8% | −0.6 |
-| US · **Meta AI** | Muse Spark 1.3 | 2026-10-19 | 55.2% (176/319) | 0.245 | −26% | −7.6% | −1.5 |
-| China · **MiMo** | MiMo-V2.6-Pro | 2026-10-19 | 50.8% (162/319) | 0.254 | −27% | −8.0% | −1.8 |
-| China · **Qwen** | Qwen3.8-Max | 2026-10-26 | 55.5% (152/274) | 0.258 | −26% | −8.3% | −2.1 |
-| US · **Grok** | Grok 4.7 | 2026-10-19 | 55.1% (207/376) | 0.245 | −15% | −8.4% | −2.2 |
+| Europe · **Mistral** | Mistral Large 4 or Medium 3.5 | 2026-12-07 | 55.0% (11/20) | 0.256 | −65% | +0.4% | +6.6 |
+| US · **ChatGPT** | GPT-6 | 2026-10-19 | 52.6% (194/369) | 0.247 | −25% | −4.4% | +1.8 |
+| China · **StepFun** | Step 5 Preview | 2026-10-19 | 56.7% (174/307) | 0.246 | −24% | −4.4% | +1.8 |
+| China · **Z.ai** | GLM-5.3 | 2026-10-21 | 59.2% (181/306) | 0.242 | −21% | −4.4% | +1.7 |
+| US · **Gemini** | Gemini 4 Argon | 2026-10-19 | 49.3% (187/379) | 0.250 | −19% | −5.4% | +0.8 |
+| US · **Claude** | Claude Opus 5.5 | 2026-10-19 | 55.3% (192/347) | 0.248 | −8% | −5.8% | +0.3 |
+| China · **Kimi** | Kimi K3 | 2026-10-19 | 51.1% (170/333) | 0.252 | −21% | −6.8% | −0.6 |
+| US · **Meta AI** | Muse Spark 1.3 | 2026-10-19 | 55.2% (182/330) | 0.245 | −26% | −7.6% | −1.5 |
+| China · **MiMo** | MiMo-V2.6-Pro | 2026-10-19 | 51.8% (171/330) | 0.253 | −27% | −8.0% | −1.8 |
+| China · **Qwen** | Qwen3.8-Max | 2026-10-26 | 55.1% (156/283) | 0.259 | −26% | −8.3% | −2.1 |
+| US · **Grok** | Grok 4.7 | 2026-10-19 | 54.8% (212/387) | 0.246 | −15% | −8.4% | −2.2 |
 | China · **ERNIE** | ERNIE 5.1 | 2026-10-19 | 48.5% (116/239) | 0.266 | −75% | −9.3% | −3.2 |
-| China · **DeepSeek** | DeepSeek V4.1 | 2026-10-19 | 51.5% (150/291) | 0.244 | −27% | −9.5% | −3.4 |
-| US · **Nemotron** | Nemotron 3 Ultra | 2026-10-23 | 49.1% (141/287) | 0.257 | −49% | −10.0% | −3.8 |
-| US · **Amazon Nova** | Amazon Nova | 2026-10-27 | 50.8% (134/264) | 0.257 | −36% | −12.7% | −6.6 |
+| China · **DeepSeek** | DeepSeek V4.1 | 2026-10-19 | 53.0% (160/302) | 0.242 | −27% | −9.5% | −3.4 |
+| US · **Nemotron** | Nemotron 3 Ultra | 2026-10-23 | 49.8% (146/293) | 0.257 | −49% | −10.0% | −3.8 |
+| US · **Amazon Nova** | Amazon Nova | 2026-10-27 | 50.4% (137/272) | 0.259 | −36% | −12.7% | −6.6 |
 | **AI Council (consensus)** | all AIs | 2026-10-16 | 53.4% | 0.247 | −19% | −5.4% | +0.8 |
 | **Crowd** | Polymarket, Kalshi | | 72.4% (n=156) | — | 0% | — | — |
 | **S&P 500** | buy and hold | 2026-10-19 | — | — | — | −6.1% | 0 |
@@ -85,7 +85,7 @@ upgrades them to a full Bitcoin attestation.
 
 ```
 pip install opentimestamps-client
-ots verify ots/2026-12-07-df119ab0f080.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
+ots verify ots/2026-12-08-27b4783ad6a4.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
 ```
 
 
