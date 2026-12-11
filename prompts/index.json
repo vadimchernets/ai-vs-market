@@ -278,5 +278,10 @@
   "run_id": "2026-12-10-am",
   "ask_sha256": "e885d968ddc6825c26dd226ed10ce5f0ee9e1dc664c3568a3bfd4d874c251ffd",
   "sealed_at": "2026-12-10T14:06:00Z"
+ },
+ {
+  "run_id": "2026-12-11-am",
+  "ask_sha256": "f909b1a9bbd453d353511c913783227a0284d269a1ef8d2ed3fd58cc640bcdfc",
+  "sealed_at": "2026-12-11T14:07:50Z"
  }
 ]
