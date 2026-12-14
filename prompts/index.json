@@ -288,5 +288,15 @@
   "run_id": "2026-12-12-btc",
   "ask_sha256": "b918be34307abd862c84d8091c307ea01d71d415389277a0e9fddfe1c54d80db",
   "sealed_at": "2026-12-12T15:29:09Z"
+ },
+ {
+  "run_id": "2026-12-13-radar",
+  "ask_sha256": "77833f9beea4ef2d55acabea3046618135e29bb66abc0c757482e38fe7c7d673",
+  "sealed_at": "2026-12-13T23:30:14Z"
+ },
+ {
+  "run_id": "2026-12-14-am",
+  "ask_sha256": "460aee575093afe5c0fcb06aeef648e0b3fd9d61a64c31d1e62c31de8cfcfa83",
+  "sealed_at": "2026-12-14T14:02:19Z"
  }
 ]

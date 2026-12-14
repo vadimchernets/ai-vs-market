@@ -3,10 +3,10 @@
  "kind": "ai-vs-market-scoreboard",
  "license": "CC BY 4.0",
  "source": "https://polyhelper.ai/trends/api/v1/",
- "generated_at": "2026-12-12T20:46:01Z",
+ "generated_at": "2026-12-14T16:51:06Z",
  "data_through_session": "2026-12-11",
  "history_start": "2026-10-16",
- "runs": 58,
+ "runs": 60,
  "scored_sessions": 39,
  "portfolio_from": "2026-10-19",
  "portfolio_to": "2026-12-11",
@@ -46,9 +46,9 @@
   "council_pct": -1.14
  },
  "chain": {
-  "lines": 2505,
-  "head_link": "05b559964a08f3925168f401430fa922c87d144564e5733af3fbfdbc6f786dbe",
-  "book_sha256": "d46e6accccdbe0ca81e540d0e497a96844b8ed27403d71cc2bca2cafcc9433aa"
+  "lines": 2568,
+  "head_link": "d10736cc5471491a0543000c0764f32ad6f00609eb13641506e40bb117d67d76",
+  "book_sha256": "bdcbda3a18b8d6f5b239db3f73b058c916d4a0e0347726847939240fe1fe8258"
  },
  "rows": [
   {
@@ -74,7 +74,7 @@
   {
    "seat": "chatgpt",
    "name": "ChatGPT",
-   "model": "GPT-6.1 Sol",
+   "model": "GPT-6",
    "side": "US",
    "since": "2026-10-19",
    "n": 404,

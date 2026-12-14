@@ -1,0 +1,6 @@
+AI vs Market sealed log head
+data through: 2026-12-11
+lines: 2568
+head link (sha256): d10736cc5471491a0543000c0764f32ad6f00609eb13641506e40bb117d67d76
+book sha256: bdcbda3a18b8d6f5b239db3f73b058c916d4a0e0347726847939240fe1fe8258
+repository: https://github.com/vadimchernets/ai-vs-market
