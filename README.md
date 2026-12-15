@@ -14,23 +14,23 @@ virtual $100,000 portfolio.
 
 | AI | Model | Since | Right | Brier | vs crowd | $100k portfolio | vs S&P 500 (pp) |
 |---|---|---|---|---|---|---|---|
-| China · **StepFun** | Step 5 Preview | 2026-10-19 | 56.0% (197/352) | 0.247 | −26% | −5.1% | +4.2 |
-| US · **ChatGPT** | GPT-6 | 2026-10-19 | 52.6% (219/416) | 0.248 | −25% | −6.3% | +3.0 |
+| China · **StepFun** | Step 5 Preview | 2026-10-19 | 56.0% (197/352) | 0.247 | −25% | −5.1% | +4.2 |
+| US · **ChatGPT** | GPT-6 | 2026-10-19 | 52.6% (219/416) | 0.248 | −24% | −6.3% | +3.0 |
 | China · **Z.ai** | GLM-5.3 | 2026-10-21 | 57.5% (203/353) | 0.246 | −23% | −6.7% | +2.5 |
-| Europe · **Mistral** | Mistral Large 4 or Medium 3.5 | 2026-12-07 | 47.6% (30/63) | 0.260 | −29% | −1.9% | +2.3 |
+| Europe · **Mistral** | Mistral Large 4 or Medium 3.5 | 2026-12-07 | 47.6% (30/63) | 0.260 | −19% | −1.9% | +2.3 |
 | US · **Claude** | Claude Opus 5.5 | 2026-10-19 | 55.6% (208/374) | 0.247 | −9% | −7.2% | +2.1 |
 | US · **Gemini** | Gemini 4 Argon | 2026-10-19 | 49.2% (209/425) | 0.250 | −19% | −7.2% | +2.0 |
-| China · **Kimi** | Kimi K3 | 2026-10-19 | 50.5% (191/378) | 0.253 | −23% | −8.2% | +1.1 |
+| China · **Kimi** | Kimi K3 | 2026-10-19 | 50.5% (191/378) | 0.253 | −22% | −8.2% | +1.1 |
 | US · **Meta AI** | Muse Spark 1.3 | 2026-10-19 | 54.4% (192/353) | 0.246 | −27% | −9.0% | +0.2 |
 | China · **Qwen** | Qwen3.8-Max | 2026-10-26 | 52.9% (172/325) | 0.261 | −25% | −9.6% | −0.3 |
 | China · **MiMo** | MiMo-V2.6-Pro | 2026-10-19 | 51.4% (181/352) | 0.254 | −27% | −10.0% | −0.8 |
 | US · **Grok** | Grok 4.7 | 2026-10-19 | 56.4% (244/433) | 0.243 | −16% | −10.5% | −1.3 |
 | China · **DeepSeek** | DeepSeek V4.1 | 2026-10-19 | 54.5% (183/336) | 0.242 | −28% | −12.0% | −2.7 |
-| US · **Nemotron** | Nemotron 3 Ultra | 2026-10-23 | 49.9% (168/337) | 0.256 | −45% | −12.1% | −2.9 |
-| China · **ERNIE** | ERNIE 5.1 | 2026-10-19 | 49.3% (135/274) | 0.263 | −74% | −12.2% | −3.0 |
+| US · **Nemotron** | Nemotron 3 Ultra | 2026-10-23 | 49.9% (168/337) | 0.256 | −44% | −12.1% | −2.9 |
+| China · **ERNIE** | ERNIE 5.1 | 2026-10-19 | 49.3% (135/274) | 0.263 | −68% | −12.2% | −3.0 |
 | US · **Amazon Nova** | Amazon Nova | 2026-10-27 | 50.0% (158/316) | 0.259 | −43% | −14.4% | −5.2 |
 | **AI Council (consensus)** | all AIs | 2026-10-16 | 53.7% | 0.247 | −20% | −6.8% | +2.5 |
-| **Crowd** | Polymarket, Kalshi | | 71.9% (n=171) | — | 0% | — | — |
+| **Crowd** | Polymarket, Kalshi | | 71.2% (n=177) | — | 0% | — | — |
 | **S&P 500** | buy and hold | 2026-10-19 | — | — | — | −9.2% | 0 |
 | **Coin** | random | | 50% | 0.250 | — | −12.3% | −3.1 |
 
@@ -85,7 +85,7 @@ upgrades them to a full Bitcoin attestation.
 
 ```
 pip install opentimestamps-client
-ots verify ots/2026-12-14-62d80d70b902.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
+ots verify ots/2026-12-14-e43da504cc09.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
 ```
 
 
