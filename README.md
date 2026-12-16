@@ -14,22 +14,22 @@ virtual $100,000 portfolio.
 
 | AI | Model | Since | Right | Brier | vs crowd | $100k portfolio | vs S&P 500 (pp) |
 |---|---|---|---|---|---|---|---|
-| China · **StepFun** | Step 5 Preview | 2026-10-19 | 55.1% (200/363) | 0.247 | −23% | −5.2% | +5.2 |
-| US · **ChatGPT** | GPT-6 | 2026-10-19 | 52.2% (223/427) | 0.248 | −23% | −6.4% | +4.0 |
+| China · **StepFun** | Step 5 Preview | 2026-10-19 | 55.2% (201/364) | 0.247 | −23% | −5.2% | +5.2 |
+| US · **ChatGPT** | GPT-6 | 2026-10-19 | 52.1% (223/428) | 0.248 | −23% | −6.4% | +4.0 |
 | China · **Z.ai** | GLM-5.3 | 2026-10-21 | 57.4% (209/364) | 0.246 | −21% | −6.9% | +3.5 |
-| Europe · **Mistral** | Mistral Large 4 or Medium 3.5 | 2026-12-07 | 47.3% (35/74) | 0.258 | −11% | −2.2% | +3.2 |
-| US · **Gemini** | Gemini 4 Argon | 2026-10-19 | 48.4% (211/436) | 0.251 | −18% | −7.3% | +3.1 |
-| US · **Claude** | Claude Opus 5.5 | 2026-10-19 | 56.4% (217/385) | 0.247 | −8% | −7.5% | +2.9 |
-| China · **Kimi** | Kimi K3 | 2026-10-19 | 50.0% (194/388) | 0.254 | −20% | −8.4% | +1.9 |
+| Europe · **Mistral** | Mistral Large 4 or Medium 3.5 | 2026-12-07 | 48.0% (36/75) | 0.258 | −11% | −2.2% | +3.2 |
+| US · **Gemini** | Gemini 4 Argon | 2026-10-19 | 48.3% (211/437) | 0.251 | −18% | −7.3% | +3.1 |
+| US · **Claude** | Claude Opus 5.5 | 2026-10-19 | 56.5% (218/386) | 0.247 | −8% | −7.5% | +2.9 |
+| China · **Kimi** | Kimi K3 | 2026-10-19 | 49.9% (194/389) | 0.254 | −20% | −8.4% | +1.9 |
 | US · **Meta AI** | Muse Spark 1.3 | 2026-10-19 | 54.4% (192/353) | 0.246 | −27% | −9.1% | +1.3 |
-| China · **Qwen** | Qwen3.8-Max | 2026-10-26 | 52.3% (174/333) | 0.261 | −23% | −9.9% | +0.5 |
-| China · **MiMo** | MiMo-V2.6-Pro | 2026-10-19 | 51.4% (186/362) | 0.254 | −24% | −10.4% | −0.0 |
-| US · **Grok** | Grok 4.7 | 2026-10-19 | 56.3% (250/444) | 0.243 | −15% | −10.9% | −0.5 |
-| US · **Nemotron** | Nemotron 3 Ultra | 2026-10-23 | 49.7% (172/346) | 0.256 | −41% | −12.5% | −2.1 |
+| China · **Qwen** | Qwen3.8-Max | 2026-10-26 | 52.4% (175/334) | 0.261 | −23% | −9.9% | +0.5 |
+| China · **MiMo** | MiMo-V2.6-Pro | 2026-10-19 | 51.2% (186/363) | 0.254 | −24% | −10.4% | −0.0 |
+| US · **Grok** | Grok 4.7 | 2026-10-19 | 56.2% (250/445) | 0.243 | −15% | −10.9% | −0.5 |
+| US · **Nemotron** | Nemotron 3 Ultra | 2026-10-23 | 49.9% (173/347) | 0.255 | −41% | −12.5% | −2.1 |
 | China · **DeepSeek** | DeepSeek V4.1 | 2026-10-19 | 54.5% (183/336) | 0.242 | −28% | −12.6% | −2.2 |
-| China · **ERNIE** | ERNIE 5.1 | 2026-10-19 | 48.9% (139/284) | 0.263 | −57% | −13.0% | −2.7 |
-| US · **Amazon Nova** | Amazon Nova | 2026-10-27 | 49.2% (160/325) | 0.260 | −38% | −14.6% | −4.3 |
-| **AI Council (consensus)** | all AIs | 2026-10-16 | 53.1% | 0.248 | −19% | −6.9% | +3.5 |
+| China · **ERNIE** | ERNIE 5.1 | 2026-10-19 | 48.8% (139/285) | 0.263 | −57% | −13.0% | −2.7 |
+| US · **Amazon Nova** | Amazon Nova | 2026-10-27 | 49.1% (160/326) | 0.260 | −38% | −14.6% | −4.3 |
+| **AI Council (consensus)** | all AIs | 2026-10-16 | 53.0% | 0.248 | −19% | −6.9% | +3.5 |
 | **Crowd** | Polymarket, Kalshi | | 70.3% (n=182) | — | 0% | — | — |
 | **S&P 500** | buy and hold | 2026-10-19 | — | — | — | −10.4% | 0 |
 | **Coin** | random | | 50% | 0.250 | — | −12.6% | −2.2 |
@@ -85,7 +85,7 @@ upgrades them to a full Bitcoin attestation.
 
 ```
 pip install opentimestamps-client
-ots verify ots/2026-12-15-00afebe75d3d.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
+ots verify ots/2026-12-15-102e1813b773.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
 ```
 
 
