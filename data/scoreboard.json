@@ -50,6 +50,18 @@
   "head_link": "2062536660a39535a836c3a50904e878e4262e5f89575f812ad3d71832f16e3c",
   "book_sha256": "6695472ff9426f92e2a9dc27c76a51b5fddc3261fa0111eda09ca99cc72c42a7"
  },
+ "poly": [
+  {
+   "key": "poly_best",
+   "name": "Poly Best",
+   "since": "2026-12-18",
+   "n": 0,
+   "hits": 0,
+   "waiting": 0,
+   "right_pct": null,
+   "brier": null
+  }
+ ],
  "rows": [
   {
    "seat": "stepfun",

@@ -29,7 +29,7 @@ virtual $100,000 portfolio.
 | US · **Nemotron** | Nemotron 3 Ultra | 2026-10-23 | 49.7% (176/354) | 0.256 | −41% | −11.9% | −2.5 |
 | China · **DeepSeek** | DeepSeek V4.1 | 2026-10-19 | 54.5% (183/336) | 0.242 | −28% | −12.1% | −2.7 |
 | US · **Amazon Nova** | Amazon Nova | 2026-10-27 | 49.1% (166/338) | 0.262 | −38% | −13.9% | −4.5 |
-| **AI Council (consensus)** | all AIs | 2026-10-16 | 53.8% | 0.247 | −20% | −6.8% | +2.6 |
+| **All AIs (consensus)** | all AIs | 2026-10-16 | 53.8% | 0.247 | −20% | −6.8% | +2.6 |
 | **Crowd** | Polymarket, Kalshi | | 71.1% (n=187) | — | 0% | — | — |
 | **S&P 500** | buy and hold | 2026-10-19 | — | — | — | −9.4% | 0 |
 | **Coin** | random | | 50% | 0.250 | — | −11.4% | −2.0 |
