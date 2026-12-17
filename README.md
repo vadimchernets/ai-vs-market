@@ -47,7 +47,7 @@ Polymarket and Kalshi questions (above 0 beats the crowd). Portfolio — virtual
 | `data/forecasts.csv` | one row per sealed forecast cell: AI, model version, market, horizon, action, probability of up, reference price, close, outcome, and the hash of its log line (`line`, `line_link`) |
 | `data/chain-head.json` | the head of the hash chain: number of records, last hash, sha256 of the published log |
 | `book/council-book.part-*.jsonl` | the original hash-chained log, one JSON object per line: the sealed answers in full (every AI's calls, views, portfolio); journal records that do not belong to the forecasts are represented only by their hash |
-| `score.py` | recomputes Right %, Brier and the number of scored calls of every AI from `data/forecasts.csv` and prints them next to `data/scoreboard.json` |
+| `score.py` | recomputes Right %, Brier and the number of scored calls of every AI from `data/forecasts.csv` and prints them next to `data/scoreboard.json`. The two can differ by a few calls: the scoreboard adds up the score lines sealed in the log each evening, where a market an AI skipped enters Brier as 50%, and a few early Bitcoin and dollar calls priced at the minute of the answer were not scored |
 | `verify.py` | checks the whole chain up to the Bitcoin-stamped head and every CSV row against it: hash of each answer line, its seal and the head (Python standard library only) |
 | `ots/` | daily OpenTimestamps (Bitcoin) stamps of the chain head |
 | `prompts/` | the exact prompt of every run and a description of the inputs each AI receives |
@@ -85,7 +85,7 @@ upgrades them to a full Bitcoin attestation.
 
 ```
 pip install opentimestamps-client
-ots verify ots/2026-12-16-b1484375fe30.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
+ots verify ots/2026-12-16-2062536660a3.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
 ```
 
 

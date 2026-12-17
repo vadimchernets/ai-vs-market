@@ -3,10 +3,10 @@
  "kind": "ai-vs-market-scoreboard",
  "license": "CC BY 4.0",
  "source": "https://polyhelper.ai/trends/api/v1/",
- "generated_at": "2026-12-17T00:58:26Z",
+ "generated_at": "2026-12-17T20:25:47Z",
  "data_through_session": "2026-12-16",
  "history_start": "2026-10-16",
- "runs": 62,
+ "runs": 63,
  "scored_sessions": 42,
  "portfolio_from": "2026-10-19",
  "portfolio_to": "2026-12-16",
@@ -46,9 +46,9 @@
   "council_pct": -0.69
  },
  "chain": {
-  "lines": 2669,
-  "head_link": "b1484375fe30eaa12882e27d55505d72beeab90b2a5c738718aa8f3622998658",
-  "book_sha256": "09434c085e1ce89bdf1e17a71ccc96dcf68bb9ac671e7646fe6bccb11adbc9c6"
+  "lines": 2686,
+  "head_link": "2062536660a39535a836c3a50904e878e4262e5f89575f812ad3d71832f16e3c",
+  "book_sha256": "6695472ff9426f92e2a9dc27c76a51b5fddc3261fa0111eda09ca99cc72c42a7"
  },
  "rows": [
   {
