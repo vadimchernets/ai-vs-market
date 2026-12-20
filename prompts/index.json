@@ -308,5 +308,15 @@
   "run_id": "2026-12-16-am",
   "ask_sha256": "b30e116d582a7efdc7eedf10e992fb2da1250c6671aa3365f8e4d6e49a611765",
   "sealed_at": "2026-12-16T14:07:26Z"
+ },
+ {
+  "run_id": "2026-12-18-am",
+  "ask_sha256": "ba53ee7816d462fda437d04f321b011f47581eac0d7bdd527be60586127d7894",
+  "sealed_at": "2026-12-18T14:07:54Z"
+ },
+ {
+  "run_id": "2026-12-19-btc",
+  "ask_sha256": "84fc1bf90ef38aada5835c7c7c3d23b47c95cb3301631e0b417ce5ae63b0663e",
+  "sealed_at": "2026-12-19T15:29:30Z"
  }
 ]
