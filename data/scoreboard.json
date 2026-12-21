@@ -3,14 +3,22 @@
  "kind": "ai-vs-market-scoreboard",
  "license": "CC BY 4.0",
  "source": "https://polyhelper.ai/trends/api/v1/",
- "generated_at": "2026-12-20T23:52:45Z",
+ "generated_at": "2026-12-21T16:50:12Z",
  "data_through_session": "2026-12-18",
  "history_start": "2026-10-16",
- "runs": 66,
+ "runs": 67,
  "scored_sessions": 43,
  "portfolio_from": "2026-10-19",
  "portfolio_to": "2026-12-18",
  "sp500_pct": -5.334,
+ "mix6040": {
+  "portfolio_pct": -2.662,
+  "vs_sp500_pp": 2.672
+ },
+ "cash": {
+  "portfolio_pct": 0.691,
+  "vs_sp500_pp": 6.025
+ },
  "coin": {
   "brier": 0.25,
   "right_pct": 50.0,
@@ -46,9 +54,9 @@
   "council_pct": 0.27
  },
  "chain": {
-  "lines": 2771,
-  "head_link": "3bdf3b3d58328aa07a3499655d3a55363e4200439e0e38aa21e87fdb7f8b0779",
-  "book_sha256": "98eec45fcdef1a81dd85d5ef4e7e38fdeabcae2f946e2c710948db5d3f61620d"
+  "lines": 2802,
+  "head_link": "b3413f540d77310b54b7bfddf1e44065035dd7a4626b65a6a63c91c220e2b139",
+  "book_sha256": "8d3e97c83d58f8546cfe814f676c4e9c69006d86e9c37c8ae38125823ca09648"
  },
  "poly": [
   {
@@ -62,11 +70,29 @@
    "brier": 0.2733
   }
  ],
+ "poly_same": {
+  "n": 10,
+  "since": "2026-12-18",
+  "through": "2026-12-18",
+  "best": 0.2733,
+  "consensus": 0.2828,
+  "coin": 0.25,
+  "market": {
+   "n": 2,
+   "assets": [
+    "GOLD",
+    "WTI"
+   ],
+   "best": 0.2899,
+   "consensus": 0.3874,
+   "market": 0.6277
+  }
+ },
  "best_market": {
   "top": [
    [
     "OpenAI",
-    74
+    71
    ],
    [
     "Anthropic",
@@ -74,11 +100,11 @@
    ],
    [
     "Google",
-    7
+    10
    ]
   ],
   "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-  "volume": 7994882
+  "volume": 8107981
  },
  "rows": [
   {
