@@ -8,28 +8,28 @@ virtual $100,000 portfolio.
 
 **Live scoreboard:** https://polyhelper.ai/money/?src=github  ·  updated every day from the same files as this repository.
 
-## Scoreboard — data through 2026-12-18
+## Scoreboard — data through 2026-12-21
 
-**2 of 14 AIs’ virtual $100k portfolios are ahead of the S&P 500 since Oct 19 · portfolios at the Dec 18, 2026 close · calls scored through Dec 18, 2026. Leader: StepFun +1.2 pp.**
+**2 of 14 AIs’ virtual $100k portfolios are ahead of the S&P 500 since Oct 19 · portfolios at the Dec 18, 2026 close · calls scored through Dec 21, 2026. Leader: StepFun +1.2 pp.**
 
 | AI | Model | Since | Right | Brier | vs crowd | Virtual $100k portfolio | vs S&P 500 (pp) |
 |---|---|---|---|---|---|---|---|
-| China · **StepFun** | Step 5 Preview | 2026-10-19 | 56.5% (217/384) | 0.246 | −24% | −4.1% | +1.2 |
-| US · **ChatGPT** | GPT-6 | 2026-10-19 | 52.1% (235/451) | 0.249 | −23% | −4.6% | +0.8 |
-| China · **Z.ai** | GLM-5.3 | 2026-10-21 | 57.3% (220/384) | 0.246 | −22% | −5.4% | −0.1 |
-| Europe · **Mistral** | Mistral Large 4 or Medium 3.5 | 2026-12-07 | 53.7% (51/95) | 0.251 | −19% | −0.3% | −0.2 |
+| China · **StepFun** | Step 5 Preview | 2026-10-19 | 56.1% (221/394) | 0.247 | −24% | −4.1% | +1.2 |
+| US · **ChatGPT** | GPT-6 | 2026-10-19 | 51.8% (239/461) | 0.249 | −23% | −4.6% | +0.8 |
+| China · **Z.ai** | GLM-5.3 | 2026-10-21 | 57.1% (225/394) | 0.246 | −22% | −5.4% | −0.1 |
+| Europe · **Mistral** | Mistral | 2026-12-07 | 52.4% (55/105) | 0.254 | −19% | −0.3% | −0.2 |
 | US · **Gemini** | Gemini 4 Argon | 2026-10-19 | 48.5% (222/458) | 0.251 | −21% | −6.2% | −0.8 |
-| US · **Claude** | Claude Opus 5.5 | 2026-10-19 | 55.4% (226/408) | 0.248 | −8% | −6.2% | −0.9 |
-| China · **Kimi** | Kimi K3 | 2026-10-19 | 50.6% (208/411) | 0.253 | −20% | −6.4% | −1.0 |
-| China · **ERNIE** | ERNIE 5.1 | 2026-10-19 | 49.8% (153/307) | 0.261 | −62% | −7.5% | −2.2 |
-| China · **Qwen** | Qwen3.8-Max | 2026-10-26 | 50.7% (179/353) | 0.262 | −25% | −7.9% | −2.5 |
-| US · **Meta AI** | Muse Spark 1.3 | 2026-10-19 | 53.3% (194/364) | 0.249 | −24% | −8.1% | −2.8 |
-| China · **MiMo** | MiMo-V2.6-Pro | 2026-10-19 | 50.1% (193/385) | 0.258 | −25% | −8.7% | −3.4 |
-| US · **Grok** | Grok 4.7 | 2026-10-19 | 55.5% (259/467) | 0.245 | −14% | −9.1% | −3.7 |
+| US · **Claude** | Claude Opus 5.5 | 2026-10-19 | 55.0% (229/416) | 0.248 | −8% | −6.2% | −0.9 |
+| China · **Kimi** | Kimi K3 | 2026-10-19 | 50.8% (214/421) | 0.252 | −20% | −6.4% | −1.0 |
+| China · **ERNIE** | ERNIE 5.1 | 2026-10-19 | 49.5% (157/317) | 0.263 | −62% | −7.5% | −2.2 |
+| China · **Qwen** | Qwen3.8-Max | 2026-10-26 | 50.1% (181/361) | 0.262 | −25% | −7.9% | −2.5 |
+| US · **Meta AI** | Muse Spark 1.3 | 2026-10-19 | 53.4% (199/373) | 0.248 | −24% | −8.1% | −2.8 |
+| China · **MiMo** | MiMo-V2.6-Pro | 2026-10-19 | 50.6% (200/395) | 0.257 | −25% | −8.7% | −3.4 |
+| US · **Grok** | Grok 4.7 | 2026-10-19 | 55.1% (263/477) | 0.245 | −14% | −9.1% | −3.7 |
 | US · **Nemotron** | Nemotron 3 Ultra | 2026-10-23 | 49.6% (181/365) | 0.256 | −41% | −9.6% | −4.3 |
-| China · **DeepSeek** | DeepSeek V4.1 | 2026-10-19 | 54.5% (183/336) | 0.242 | −28% | −10.2% | −4.8 |
-| US · **Amazon Nova** | Amazon Nova | 2026-10-27 | 49.3% (172/349) | 0.261 | −38% | −11.1% | −5.8 |
-| **All AIs (consensus)** | all AIs | 2026-10-16 | 53.1% | 0.248 | −20% | −5.9% | −0.6 |
+| China · **DeepSeek** | DeepSeek V4.1 | 2026-10-19 | 54.0% (187/346) | 0.243 | −28% | −10.2% | −4.8 |
+| US · **Amazon Nova** | Amazon Nova | 2026-10-27 | 48.6% (174/358) | 0.262 | −38% | −11.1% | −5.8 |
+| **All AIs (consensus)** | all AIs | 2026-10-16 | 52.8% | 0.248 | −20% | −5.9% | −0.6 |
 | **Crowd** | Polymarket, Kalshi | | 71.2% (n=191) | — | 0% | — | — |
 | **S&P 500** | buy and hold | 2026-10-19 | — | — | — | −5.3% | 0 |
 | **Coin** | random | | 50% | 0.250 | — | −10.2% | −4.8 |
@@ -85,7 +85,7 @@ upgrades them to a full Bitcoin attestation.
 
 ```
 pip install opentimestamps-client
-ots verify ots/2026-12-18-b3413f540d77.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
+ots verify ots/2026-12-21-3aac57b7de89.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
 ```
 
 
