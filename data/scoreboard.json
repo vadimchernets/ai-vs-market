@@ -3,7 +3,7 @@
  "kind": "ai-vs-market-scoreboard",
  "license": "CC BY 4.0",
  "source": "https://polyhelper.ai/trends/api/v1/",
- "generated_at": "2026-12-23T17:59:46Z",
+ "generated_at": "2026-12-23T19:06:00Z",
  "data_through_session": "2026-12-22",
  "history_start": "2026-10-16",
  "runs": 69,
@@ -405,9 +405,9 @@
   "council_pct": -0.41
  },
  "chain": {
-  "lines": 2866,
-  "head_link": "53c74434fb4c41d90b9ce3baa3b7cbda93707e68f132d043f6c84d3f4118ba72",
-  "book_sha256": "c2f336bd3948151df61322a2d3374e78a584886659aa302ea66197ef5557fe61"
+  "lines": 2868,
+  "head_link": "a757a0c79cdfb101441b78f5aca689c89d1d6ec42e64ffc4635782f12af4ca10",
+  "book_sha256": "1d6e0bd18b1dc5fd3436fa005781c5820e83b4dc50390e90874dae64bd4b7f2f"
  },
  "poly": [
   {
@@ -436,26 +436,27 @@
    ],
    "best": 0.2493,
    "consensus": 0.3013,
-   "market": 0.4055
+   "market": 0.4055,
+   "super": 0.3851
   }
  },
  "best_market": {
   "top": [
    [
     "OpenAI",
-    73
-   ],
-   [
-    "Google",
-    13
+    77
    ],
    [
     "Anthropic",
     12
+   ],
+   [
+    "Google",
+    8
    ]
   ],
   "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-  "volume": 9054219
+  "volume": 9075384
  },
  "rows": [
   {
