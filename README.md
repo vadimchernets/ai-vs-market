@@ -85,7 +85,7 @@ upgrades them to a full Bitcoin attestation.
 
 ```
 pip install opentimestamps-client
-ots verify ots/2026-12-22-139e6d3700ca.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
+ots verify ots/2026-12-22-488cfae6d536.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
 ```
 
 
