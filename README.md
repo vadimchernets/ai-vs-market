@@ -15,7 +15,7 @@ $100,000 portfolio.
 | AI | Model | Since | Right | Brier | vs crowd | $100k portfolio | vs S&P 500 (pp) |
 |---|---|---|---|---|---|---|---|
 | China · **StepFun** | Step 5 Preview | 2026-10-19 | 56.1% (226/403) | 0.247 | −27% | −4.8% | +0.1 |
-| Europe · **Mistral** | Mistral | 2026-12-07 | 52.2% (59/113) | 0.253 | −29% | +0.3% | −0.2 |
+| Europe · **Mistral** | Mistral Large 4 or Medium 3.5 | 2026-12-07 | 52.2% (59/113) | 0.253 | −29% | +0.3% | −0.2 |
 | US · **ChatGPT** | GPT-6 | 2026-10-19 | 51.7% (243/470) | 0.250 | −24% | −5.4% | −0.6 |
 | China · **Z.ai** | GLM-5.3 | 2026-10-21 | 56.6% (228/403) | 0.247 | −24% | −5.5% | −0.6 |
 | US · **Claude** | Claude Opus 5.5 | 2026-10-19 | 54.2% (230/424) | 0.248 | −9% | −5.9% | −1.1 |
@@ -85,7 +85,7 @@ upgrades them to a full Bitcoin attestation.
 
 ```
 pip install opentimestamps-client
-ots verify ots/2026-12-22-488cfae6d536.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
+ots verify ots/2026-12-22-53c74434fb4c.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
 ```
 
 

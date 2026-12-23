@@ -333,5 +333,10 @@
   "run_id": "2026-12-22-am",
   "ask_sha256": "8d3efdd4177e5d54071ceffd2957a042d7c8d4e69df52a1dc135f6c4e0c703af",
   "sealed_at": "2026-12-22T14:02:44Z"
+ },
+ {
+  "run_id": "2026-12-23-am",
+  "ask_sha256": "19a2ee45d64b910a5d14173600fed882f87c9f8a29a1d647723336f25da6d6e4",
+  "sealed_at": "2026-12-23T14:09:56Z"
  }
 ]
