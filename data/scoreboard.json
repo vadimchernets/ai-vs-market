@@ -3,7 +3,7 @@
  "kind": "ai-vs-market-scoreboard",
  "license": "CC BY 4.0",
  "source": "https://polyhelper.ai/trends/api/v1/",
- "generated_at": "2026-12-24T01:13:51Z",
+ "generated_at": "2026-12-24T02:51:46Z",
  "data_through_session": "2026-12-23",
  "history_start": "2026-10-16",
  "runs": 69,
@@ -380,16 +380,16 @@
   "right_pct": 53.0,
   "portfolio_pct": -6.241,
   "vs_sp500_pp": -1.381,
-  "crowd_bss": -0.2093
+  "crowd_bss": -0.2068
  },
  "crowd": {
-  "right_pct": 71.9,
-  "council_right_pct": 70.4,
-  "n": 196,
+  "right_pct": 71.7,
+  "council_right_pct": 70.7,
+  "n": 198,
   "venues": "Polymarket, Kalshi",
-  "brier": 0.184871,
-  "council_brier_same": 0.215278,
-  "brier_n": 132
+  "brier": 0.184047,
+  "council_brier_same": 0.214438,
+  "brier_n": 134
  },
  "headline": {
   "beat": 1,
@@ -405,9 +405,9 @@
   "council_pct": -0.41
  },
  "chain": {
-  "lines": 2878,
-  "head_link": "de101c0049b5f0d32a352700f02276806bc0b43add732d85b0fe6937c9ebebb3",
-  "book_sha256": "4b8070f222ea859a742bac9b9c009af5b0e49717616c1307a5431c730f576028"
+  "lines": 2886,
+  "head_link": "0522c931fa1d03172f242d3cbcb05d079a45212ed8092521a65a9340664a2ff5",
+  "book_sha256": "ba24dccc01cd6c790fbd02fc9c5c880f46cd3c96fcba72cf4a92cc13b0f61c0f"
  },
  "poly": [
   {
@@ -429,15 +429,15 @@
   "consensus": 0.2632,
   "coin": 0.25,
   "market": {
-   "n": 5,
+   "n": 6,
    "assets": [
     "GOLD",
     "WTI"
    ],
-   "best": 0.2493,
-   "consensus": 0.3013,
-   "market": 0.4055,
-   "super": 0.3851
+   "best": 0.2446,
+   "consensus": 0.284,
+   "market": 0.3806,
+   "super": 0.3631
   }
  },
  "best_market": {
@@ -456,7 +456,7 @@
    ]
   ],
   "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-  "volume": 9099575
+  "volume": 9104474
  },
  "rows": [
   {
@@ -469,8 +469,8 @@
    "right_pct": 56.7,
    "hits": 234,
    "brier": 0.2465,
-   "crowd_bss": -0.2656,
-   "crowd_n": 159,
+   "crowd_bss": -0.2618,
+   "crowd_n": 161,
    "portfolio_pct": -4.758,
    "vs_sp500_pp": 0.102,
    "week_pf_pct": -0.71,
@@ -524,8 +524,8 @@
    "right_pct": 52.1,
    "hits": 250,
    "brier": 0.2497,
-   "crowd_bss": -0.2396,
-   "crowd_n": 172,
+   "crowd_bss": -0.2362,
+   "crowd_n": 174,
    "portfolio_pct": -5.436,
    "vs_sp500_pp": -0.576,
    "week_pf_pct": -0.98,
@@ -588,8 +588,8 @@
    "right_pct": 54.6,
    "hits": 237,
    "brier": 0.2473,
-   "crowd_bss": -0.0924,
-   "crowd_n": 188,
+   "crowd_bss": -0.0893,
+   "crowd_n": 190,
    "portfolio_pct": -5.94,
    "vs_sp500_pp": -1.08,
    "week_pf_pct": 0.1,
@@ -615,8 +615,8 @@
    "right_pct": 51.0,
    "hits": 223,
    "brier": 0.2525,
-   "crowd_bss": -0.2166,
-   "crowd_n": 157,
+   "crowd_bss": -0.2164,
+   "crowd_n": 159,
    "portfolio_pct": -6.608,
    "vs_sp500_pp": -1.748,
    "week_pf_pct": -0.3,
@@ -706,8 +706,8 @@
    "right_pct": 50.4,
    "hits": 191,
    "brier": 0.2616,
-   "crowd_bss": -0.269,
-   "crowd_n": 155,
+   "crowd_bss": -0.2662,
+   "crowd_n": 157,
    "portfolio_pct": -8.412,
    "vs_sp500_pp": -3.552,
    "week_pf_pct": -0.64,
@@ -733,8 +733,8 @@
    "right_pct": 52.7,
    "hits": 207,
    "brier": 0.2501,
-   "crowd_bss": -0.248,
-   "crowd_n": 135,
+   "crowd_bss": -0.2421,
+   "crowd_n": 137,
    "portfolio_pct": -8.449,
    "vs_sp500_pp": -3.589,
    "week_pf_pct": -0.4,
@@ -787,8 +787,8 @@
    "right_pct": 55.0,
    "hits": 273,
    "brier": 0.2453,
-   "crowd_bss": -0.1578,
-   "crowd_n": 185,
+   "crowd_bss": -0.155,
+   "crowd_n": 187,
    "portfolio_pct": -8.849,
    "vs_sp500_pp": -3.989,
    "week_pf_pct": 0.14,

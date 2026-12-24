@@ -14,7 +14,7 @@ $100,000 portfolio.
 
 | AI | Model | Since | Right | Brier | vs crowd | $100k portfolio | vs S&P 500 (pp) |
 |---|---|---|---|---|---|---|---|
-| China · **StepFun** | Step 5 Preview | 2026-10-19 | 56.7% (234/413) | 0.246 | −27% | −4.8% | +0.1 |
+| China · **StepFun** | Step 5 Preview | 2026-10-19 | 56.7% (234/413) | 0.246 | −26% | −4.8% | +0.1 |
 | Europe · **Mistral** | Mistral Large 4 or Medium 3.5 | 2026-12-07 | 52.2% (59/113) | 0.253 | −29% | +0.3% | −0.2 |
 | US · **ChatGPT** | GPT-6 | 2026-10-19 | 52.1% (250/480) | 0.250 | −24% | −5.4% | −0.6 |
 | China · **Z.ai** | GLM-5.3 | 2026-10-21 | 56.5% (234/414) | 0.247 | −24% | −5.5% | −0.6 |
@@ -23,14 +23,14 @@ $100,000 portfolio.
 | US · **Gemini** | Gemini 4 Argon | 2026-10-19 | 48.6% (227/467) | 0.251 | −22% | −6.7% | −1.8 |
 | China · **ERNIE** | ERNIE 5.1 | 2026-10-19 | 49.5% (157/317) | 0.263 | −63% | −7.9% | −3.0 |
 | China · **Qwen** | Qwen3.8-Max | 2026-10-26 | 50.4% (191/379) | 0.262 | −27% | −8.4% | −3.6 |
-| US · **Meta AI** | Muse Spark 1.3 | 2026-10-19 | 52.7% (207/393) | 0.250 | −25% | −8.4% | −3.6 |
+| US · **Meta AI** | Muse Spark 1.3 | 2026-10-19 | 52.7% (207/393) | 0.250 | −24% | −8.4% | −3.6 |
 | China · **MiMo** | MiMo-V2.6-Pro | 2026-10-19 | 50.2% (203/404) | 0.257 | −26% | −8.6% | −3.8 |
 | US · **Grok** | Grok 4.7 | 2026-10-19 | 55.0% (273/496) | 0.245 | −16% | −8.8% | −4.0 |
 | China · **DeepSeek** | DeepSeek V4.1 | 2026-10-19 | 53.7% (190/354) | 0.244 | −30% | −9.6% | −4.8 |
 | US · **Nemotron** | Nemotron 3 Ultra | 2026-10-23 | 49.6% (181/365) | 0.256 | −41% | −9.9% | −5.0 |
 | US · **Amazon Nova** | Amazon Nova | 2026-10-27 | 48.6% (180/370) | 0.262 | −40% | −12.0% | −7.1 |
 | **All AIs (consensus)** | all AIs | 2026-10-16 | 53.0% | 0.248 | −21% | −6.2% | −1.4 |
-| **Crowd** | Polymarket, Kalshi | | 71.9% (n=196) | — | 0% | — | — |
+| **Crowd** | Polymarket, Kalshi | | 71.7% (n=198) | — | 0% | — | — |
 | **S&P 500** | buy and hold | 2026-10-19 | — | — | — | −4.9% | 0 |
 | **Coin** | random | | 50% | 0.250 | — | −11.5% | −6.6 |
 
@@ -85,7 +85,7 @@ upgrades them to a full Bitcoin attestation.
 
 ```
 pip install opentimestamps-client
-ots verify ots/2026-12-23-de101c0049b5.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
+ots verify ots/2026-12-23-0522c931fa1d.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
 ```
 
 
