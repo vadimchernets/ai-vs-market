@@ -17,7 +17,7 @@ grep -h '"run_id": "2026-12-04-am"' book/*.jsonl | grep -o '"ask_sha256": "[0-9a
   Treasury yield, dollar index, VIX, gold, WTI, Brent, copper, Bitcoin) with price, day / week / month change, 52-week
   range and the UTC time of each quote. The AIs are told to use these prices and not to look up others.
 - **Pre-open futures** (ES, NQ, YM, RTY) as context, not scored.
-- **Crowd questions** — the exact yes/no questions of Polymarket and Kalshi for the same day (wording only, no price):
+- **Crowd questions** — the exact yes/no questions of Polymarket for the same day (wording only, no price):
   each AI gives its own probability, which is later compared with the crowd's price.
 - **What markets price now** — e.g. Fed decision and CPI odds, as context.
 - **Portfolio league** — the standing of every virtual $100,000 account; each AI sees its own positions, cash and

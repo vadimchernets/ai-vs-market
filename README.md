@@ -3,7 +3,7 @@
 Every weekday before the New York open, leading AIs from the US, China and Europe (ChatGPT, Claude, Gemini, Grok, DeepSeek, Qwen, Kimi, Mistral and more)
 forecast 12 markets — S&P 500, Nasdaq 100, Dow, chips, 10-year Treasury, dollar, gold, oil (WTI, Brent), copper, VIX and Bitcoin —
 on 1-day, 1-week and 1-month horizons, with web search. Each forecast is sealed into a hash-chained log before the open and scored
-after the close against the market, the prediction-market crowd (Polymarket, Kalshi), the S&P 500 and a coin. Every AI also runs a
+after the close against the market, the prediction-market crowd (Polymarket), the S&P 500 and a coin. Every AI also runs a
 $100,000 portfolio.
 
 **Live scoreboard:** https://polyhelper.ai/money/?src=github  ·  updated every day from the same files as this repository.
@@ -14,29 +14,29 @@ $100,000 portfolio.
 
 | AI | Model | Since | Right | Brier | vs crowd | $100k portfolio | vs S&P 500 (pp) |
 |---|---|---|---|---|---|---|---|
-| China · **StepFun** | Step 5 Preview | 2026-10-19 | 56.5% (234/414) | 0.247 | −26% | −4.1% | −0.7 |
-| US · **ChatGPT** | GPT-6 | 2026-10-19 | 52.2% (256/490) | 0.250 | −24% | −4.7% | −1.4 |
-| China · **Z.ai** | GLM-5.3 | 2026-10-21 | 56.4% (239/424) | 0.246 | −24% | −4.8% | −1.4 |
-| Europe · **Mistral** | Mistral Large 4 or Medium 3.5 | 2026-12-07 | 52.2% (59/113) | 0.253 | −29% | +0.5% | −1.5 |
-| US · **Claude** | Claude Opus 5.5 | 2026-10-19 | 55.0% (243/442) | 0.247 | −9% | −5.5% | −2.2 |
-| China · **Kimi** | Kimi K3 | 2026-10-19 | 51.2% (229/447) | 0.252 | −22% | −6.1% | −2.7 |
-| US · **Gemini** | Gemini 4 Argon | 2026-10-19 | 48.6% (230/473) | 0.251 | −22% | −6.1% | −2.8 |
-| China · **MiMo** | MiMo-V2.6-Pro | 2026-10-19 | 50.2% (203/404) | 0.257 | −26% | −7.7% | −4.4 |
-| China · **ERNIE** | ERNIE 5.1 | 2026-10-19 | 49.5% (157/317) | 0.263 | −63% | −7.8% | −4.5 |
-| China · **Qwen** | Qwen3.8-Max | 2026-10-26 | 50.6% (196/387) | 0.262 | −27% | −8.0% | −4.6 |
-| US · **Meta AI** | Muse Spark 1.3 | 2026-10-19 | 52.5% (207/394) | 0.250 | −24% | −8.3% | −4.9 |
-| US · **Grok** | Grok 4.7 | 2026-10-19 | 55.5% (281/506) | 0.245 | −16% | −8.7% | −5.3 |
-| US · **Nemotron** | Nemotron 3 Ultra | 2026-10-23 | 49.6% (181/365) | 0.256 | −41% | −9.1% | −5.7 |
-| China · **DeepSeek** | DeepSeek V4.1 | 2026-10-19 | 53.7% (190/354) | 0.244 | −30% | −9.4% | −6.0 |
-| US · **Amazon Nova** | Amazon Nova | 2026-10-27 | 49.0% (187/382) | 0.263 | −40% | −10.9% | −7.5 |
-| **All AIs (consensus)** | all AIs | 2026-10-16 | 53.1% | 0.248 | −21% | −5.6% | −2.3 |
-| **Crowd** | Polymarket, Kalshi | | 71.7% (n=198) | — | 0% | — | — |
+| China · **StepFun** | Step 5 Preview | 2026-10-19 | 56.5% (234/414) | 0.247 | −17% | −4.1% | −0.7 |
+| US · **ChatGPT** | GPT-6 | 2026-10-19 | 52.2% (256/490) | 0.250 | −10% | −4.7% | −1.4 |
+| China · **Z.ai** | GLM-5.3 | 2026-10-21 | 56.4% (239/424) | 0.246 | −11% | −4.8% | −1.4 |
+| Europe · **Mistral** | Mistral Large 4 or Medium 3.5 | 2026-12-07 | 52.2% (59/113) | 0.253 | −52% | +0.5% | −1.5 |
+| US · **Claude** | Claude Opus 5.5 | 2026-10-19 | 55.0% (243/442) | 0.247 | −6% | −5.5% | −2.2 |
+| China · **Kimi** | Kimi K3 | 2026-10-19 | 51.2% (229/447) | 0.252 | −16% | −6.1% | −2.7 |
+| US · **Gemini** | Gemini 4 Argon | 2026-10-19 | 48.6% (230/473) | 0.251 | −13% | −6.1% | −2.8 |
+| China · **MiMo** | MiMo-V2.6-Pro | 2026-10-19 | 50.2% (203/404) | 0.257 | −17% | −7.7% | −4.4 |
+| China · **ERNIE** | ERNIE 5.1 | 2026-10-19 | 49.5% (157/317) | 0.263 | −52% | −7.8% | −4.5 |
+| China · **Qwen** | Qwen3.8-Max | 2026-10-26 | 50.6% (196/387) | 0.262 | −18% | −8.0% | −4.6 |
+| US · **Meta AI** | Muse Spark 1.3 | 2026-10-19 | 52.5% (207/394) | 0.250 | −19% | −8.3% | −4.9 |
+| US · **Grok** | Grok 4.7 | 2026-10-19 | 55.5% (281/506) | 0.245 | −12% | −8.7% | −5.3 |
+| US · **Nemotron** | Nemotron 3 Ultra | 2026-10-23 | 49.6% (181/365) | 0.256 | −43% | −9.1% | −5.7 |
+| China · **DeepSeek** | DeepSeek V4.1 | 2026-10-19 | 53.7% (190/354) | 0.244 | −17% | −9.4% | −6.0 |
+| US · **Amazon Nova** | Amazon Nova | 2026-10-27 | 49.0% (187/382) | 0.263 | −41% | −10.9% | −7.5 |
+| **All AIs (consensus)** | all AIs | 2026-10-16 | 53.1% | 0.248 | −14% | −5.6% | −2.3 |
+| **Crowd** | Polymarket | | 68.3% (n=120) | — | 0% | — | — |
 | **S&P 500** | buy and hold | 2026-10-19 | — | — | — | −3.4% | 0 |
 | **Coin** | random | | 50% | 0.250 | — | −11.7% | −8.4 |
 
 
 Right — calls where the direction came true. Brier — lower is better, a coin scores 0.250. vs crowd — Brier skill score on the same
-Polymarket and Kalshi questions (above 0 beats the crowd). Portfolio — $100,000 per AI, weights set by the AI every week,
+Polymarket questions (above 0 beats the crowd). Portfolio — $100,000 per AI, weights set by the AI every week,
 2026-10-19 → 2026-12-24; the S&P 500 made −3.4% over the same dates.
 
 ## Files
