@@ -4,7 +4,8 @@
     python3 verify.py            # checks book/*.jsonl and data/forecasts.csv in this folder
 
 The log is the original hash chain, line by line, up to the head that is stamped in Bitcoin (OpenTimestamps, ots/).
-Answer lines are published as they were sealed. Records of the journal that do not belong to the forecasts are represented
+Answer lines are published as they were sealed (a line carrying "redacted" has licensed third-party market data taken out: its link
+and seal are those of the full line and are held by the next record's prev). Records of the journal that do not belong to the forecasts are represented
 only by their hash: {"n", "prev", "digest"} (digest = the link of that record).
 
 1. Answer line: link == sha256(canonical JSON of the line without "link"),
@@ -43,7 +44,9 @@ def main():
                 else:
                     full += 1
                     link = hashlib.sha256(canon({k: v for k, v in line.items() if k != "link"}).encode("utf-8")).hexdigest()
-                    if link != line.get("link"):
+                    if link != line.get("link") and isinstance(line.get("redacted"), str):
+                        link = line.get("link")   # a redacted public copy (licensed third-party market data taken out): link and seal are the full line's, held by the next record's prev
+                    elif link != line.get("link"):
                         print(f"record {n}: hash does not match"); return 1
                     seals[n] = line.get("seal")
                 prev = link
