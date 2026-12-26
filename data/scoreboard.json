@@ -447,6 +447,62 @@
    "best": 0.2446,
    "consensus": 0.284,
    "market": 0.3806,
+   "cards": [
+    {
+     "session": "2026-12-23",
+     "asset": "GOLD",
+     "best": 0.53,
+     "market": 0.4936,
+     "up": 1,
+     "brier_best": 0.2209,
+     "brier_market": 0.2564
+    },
+    {
+     "session": "2026-12-22",
+     "asset": "WTI",
+     "best": 0.53,
+     "market": 0.8371,
+     "up": 1,
+     "brier_best": 0.2209,
+     "brier_market": 0.0265
+    },
+    {
+     "session": "2026-12-22",
+     "asset": "GOLD",
+     "best": 0.5067,
+     "market": 0.1888,
+     "up": 1,
+     "brier_best": 0.2434,
+     "brier_market": 0.658
+    },
+    {
+     "session": "2026-12-21",
+     "asset": "GOLD",
+     "best": 0.45,
+     "market": 0.2955,
+     "up": 0,
+     "brier_best": 0.2025,
+     "brier_market": 0.0873
+    },
+    {
+     "session": "2026-12-18",
+     "asset": "WTI",
+     "best": 0.47,
+     "market": 0.311,
+     "up": 1,
+     "brier_best": 0.2809,
+     "brier_market": 0.4747
+    },
+    {
+     "session": "2026-12-18",
+     "asset": "GOLD",
+     "best": 0.4533,
+     "market": 0.1164,
+     "up": 1,
+     "brier_best": 0.2988,
+     "brier_market": 0.7807
+    }
+   ],
    "super": 0.3631
   }
  },
@@ -454,19 +510,19 @@
   "top": [
    [
     "OpenAI",
-    91
+    93
    ],
    [
     "Google",
-    7
+    6
    ],
    [
     "Anthropic",
-    1
+    2
    ]
   ],
   "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-  "volume": 9485277
+  "volume": 9628864
  },
  "rows": [
   {
