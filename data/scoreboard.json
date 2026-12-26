@@ -3,10 +3,10 @@
  "kind": "ai-vs-market-scoreboard",
  "license": "CC BY 4.0",
  "source": "https://polyhelper.ai/trends/api/v1/",
- "generated_at": "2026-12-25T02:27:59Z",
+ "generated_at": "2026-12-25T22:15:08Z",
  "data_through_session": "2026-12-24",
  "history_start": "2026-10-16",
- "runs": 70,
+ "runs": 71,
  "scored_sessions": 47,
  "sessions": {
   "k": 47,
@@ -248,6 +248,11 @@
    "to": "2026-10-20T03:15:33Z",
    "scored": true
   },
+  "2026-12-25": {
+   "from": "2026-12-25T11:48:23Z",
+   "to": "2026-12-25T12:08:28Z",
+   "scored": null
+  },
   "2026-12-20": {
    "from": "2026-12-20T22:18:31Z",
    "to": "2026-12-20T23:50:34Z",
@@ -410,28 +415,28 @@
   "council_pct": 0.22
  },
  "chain": {
-  "lines": 2916,
-  "head_link": "b59c85563a6dd5f49155b212e6bcad83878e7dd7265cc29dcd1a1364640acb95",
-  "book_sha256": "fb611ec2c01a7606d1210d89987a461585637d04cc2829227daa06938df2e7dd"
+  "lines": 2933,
+  "head_link": "89915a5d23a8205418a0c37703463b28c80909c70f46fc1f37b55b6241c10393",
+  "book_sha256": "82c487ddb5151ff33a6cd304aa09f15431a28a1146bd5f8c298e93cd0cddb07f"
  },
  "poly": [
   {
    "key": "poly_best",
    "name": "Poly Best",
    "since": "2026-12-18",
-   "n": 45,
-   "hits": 22,
-   "waiting": 9,
-   "right_pct": 48.9,
-   "brier": 0.254
+   "n": 54,
+   "hits": 28,
+   "waiting": 11,
+   "right_pct": 51.9,
+   "brier": 0.2504
   }
  ],
  "poly_same": {
-  "n": 45,
+  "n": 54,
   "since": "2026-12-18",
   "through": "2026-12-24",
-  "best": 0.254,
-  "consensus": 0.2584,
+  "best": 0.2504,
+  "consensus": 0.2545,
   "coin": 0.25,
   "market": {
    "n": 6,
@@ -449,19 +454,19 @@
   "top": [
    [
     "OpenAI",
-    92
+    91
    ],
    [
     "Google",
-    6
+    7
    ],
    [
     "Anthropic",
-    2
+    1
    ]
   ],
   "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-  "volume": 9337232
+  "volume": 9485277
  },
  "rows": [
   {
