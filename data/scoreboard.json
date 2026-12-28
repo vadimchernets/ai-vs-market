@@ -3,7 +3,7 @@
  "kind": "ai-vs-market-scoreboard",
  "license": "CC BY 4.0",
  "source": "https://polyhelper.ai/trends/api/v1/",
- "generated_at": "2026-12-28T14:50:16Z",
+ "generated_at": "2026-12-28T18:52:46Z",
  "data_through_session": "2026-12-24",
  "history_start": "2026-10-16",
  "runs": 74,
@@ -430,9 +430,9 @@
   "council_pct": 0.22
  },
  "chain": {
-  "lines": 2991,
-  "head_link": "c0bb9c80dbc3a11c446e39f9bfd2cfee6ecdc2e28e79d7deafd0333c925b33c7",
-  "book_sha256": "b3dd403497be0eab4250a7071e42eb239261ffb103e0237e18b833668a319353"
+  "lines": 2992,
+  "head_link": "9ee5f4fd056db01f46e772a571cd8aeee5f8559ebbffb6771641f6294705bddd",
+  "book_sha256": "ec003f39551940e651a301326de2277343d4e5ff8ad00ba918ba265488432b2e"
  },
  "poly": [
   {
@@ -525,11 +525,11 @@
   "top": [
    [
     "OpenAI",
-    88
+    89
    ],
    [
     "Google",
-    10
+    9
    ],
    [
     "Anthropic",
@@ -537,7 +537,7 @@
    ]
   ],
   "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-  "volume": 10177824
+  "volume": 10180145
  },
  "rows": [
   {
