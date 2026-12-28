@@ -3,10 +3,10 @@
  "kind": "ai-vs-market-scoreboard",
  "license": "CC BY 4.0",
  "source": "https://polyhelper.ai/trends/api/v1/",
- "generated_at": "2026-12-27T02:56:36Z",
+ "generated_at": "2026-12-28T01:55:58Z",
  "data_through_session": "2026-12-24",
  "history_start": "2026-10-16",
- "runs": 72,
+ "runs": 73,
  "scored_sessions": 47,
  "sessions": {
   "k": 47,
@@ -248,10 +248,15 @@
    "to": "2026-10-20T03:15:33Z",
    "scored": true
   },
+  "2026-12-27": {
+   "from": "2026-12-27T22:20:50Z",
+   "to": "2026-12-28T00:23:20Z",
+   "scored": null
+  },
   "2026-12-26": {
    "from": "2026-12-26T14:35:27Z",
    "to": "2026-12-26T17:28:54Z",
-   "scored": null
+   "scored": false
   },
   "2026-12-25": {
    "from": "2026-12-25T11:48:23Z",
@@ -420,9 +425,9 @@
   "council_pct": 0.22
  },
  "chain": {
-  "lines": 2950,
-  "head_link": "2c07346c70e1cede13e5430cd28aea042656c280be9b1c4412f248cabfe220a5",
-  "book_sha256": "303a8b387a00467396647f47e958e97d8863f8761476c2317d5e7b1a6f89ada4"
+  "lines": 2977,
+  "head_link": "500060926d422d1eca742afeb4108a96cdae828dd717471e10b9f7988cbfcf1e",
+  "book_sha256": "0481a31098c00cb88efa7ed3b498f4585e17bea66847d59a579940af422d28e2"
  },
  "poly": [
   {
@@ -527,7 +532,7 @@
    ]
   ],
   "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-  "volume": 9821126
+  "volume": 9928169
  },
  "rows": [
   {
