@@ -3,10 +3,10 @@
  "kind": "ai-vs-market-scoreboard",
  "license": "CC BY 4.0",
  "source": "https://polyhelper.ai/trends/api/v1/",
- "generated_at": "2026-12-28T02:59:40Z",
+ "generated_at": "2026-12-28T14:24:16Z",
  "data_through_session": "2026-12-24",
  "history_start": "2026-10-16",
- "runs": 73,
+ "runs": 74,
  "scored_sessions": 47,
  "sessions": {
   "k": 47,
@@ -248,10 +248,15 @@
    "to": "2026-10-20T03:15:33Z",
    "scored": true
   },
+  "2026-12-28": {
+   "from": "2026-12-28T11:48:03Z",
+   "to": "2026-12-28T11:54:39Z",
+   "scored": null
+  },
   "2026-12-27": {
    "from": "2026-12-27T22:20:50Z",
    "to": "2026-12-28T00:23:20Z",
-   "scored": null
+   "scored": false
   },
   "2026-12-26": {
    "from": "2026-12-26T14:35:27Z",
@@ -425,9 +430,9 @@
   "council_pct": 0.22
  },
  "chain": {
-  "lines": 2977,
-  "head_link": "500060926d422d1eca742afeb4108a96cdae828dd717471e10b9f7988cbfcf1e",
-  "book_sha256": "0481a31098c00cb88efa7ed3b498f4585e17bea66847d59a579940af422d28e2"
+  "lines": 2990,
+  "head_link": "eaf3251275bcffb773fe825a64916545ece0185ce252b764e809f4687dfc3b7b",
+  "book_sha256": "0b5d4fedc6dbb7c2cd30c879a925a7cf09e116bc7a72cf8bc75a56073ce2e82c"
  },
  "poly": [
   {
@@ -520,7 +525,7 @@
   "top": [
    [
     "OpenAI",
-    91
+    90
    ],
    [
     "Google",
@@ -528,11 +533,11 @@
    ],
    [
     "Anthropic",
-    1
+    2
    ]
   ],
   "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-  "volume": 9990875
+  "volume": 10077748
  },
  "rows": [
   {
@@ -629,7 +634,7 @@
   {
    "seat": "lechat",
    "name": "Mistral",
-   "model": "Mistral Large 4 or Medium 3.5",
+   "model": "Mistral",
    "side": "EU",
    "since": "2026-12-07",
    "n": 113,
@@ -646,7 +651,7 @@
    "group": "main",
    "versions": [
     {
-     "model": "Mistral Large 4 or Medium 3.5",
+     "model": "Mistral",
      "hits": 59,
      "n": 113
     }

@@ -17,7 +17,7 @@ $100,000 portfolio.
 | China · **StepFun** | Step 5 Preview | 2026-10-19 | 56.5% (234/414) | 0.247 | −17% | −4.1% | −0.7 |
 | US · **ChatGPT** | GPT-6 | 2026-10-19 | 52.2% (256/490) | 0.250 | −10% | −4.7% | −1.4 |
 | China · **Z.ai** | GLM-5.3 | 2026-10-21 | 56.4% (239/424) | 0.246 | −11% | −4.8% | −1.4 |
-| Europe · **Mistral** | Mistral Large 4 or Medium 3.5 | 2026-12-07 | 52.2% (59/113) | 0.253 | −52% | +0.5% | −1.5 |
+| Europe · **Mistral** | Mistral | 2026-12-07 | 52.2% (59/113) | 0.253 | −52% | +0.5% | −1.5 |
 | US · **Claude** | Claude Opus 5.5 | 2026-10-19 | 55.0% (243/442) | 0.247 | −6% | −5.5% | −2.2 |
 | China · **Kimi** | Kimi K3 | 2026-10-19 | 51.2% (229/447) | 0.252 | −16% | −6.1% | −2.7 |
 | US · **Gemini** | Gemini 4 Argon | 2026-10-19 | 48.6% (230/473) | 0.251 | −13% | −6.1% | −2.8 |
@@ -85,7 +85,7 @@ upgrades them to a full Bitcoin attestation.
 
 ```
 pip install opentimestamps-client
-ots verify ots/2026-12-24-500060926d42.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
+ots verify ots/2026-12-24-eaf3251275bc.txt.ots      # needs a Bitcoin node; or drop both files on https://opentimestamps.org
 ```
 
 
