@@ -3,7 +3,7 @@
  "kind": "ai-vs-market-scoreboard",
  "license": "CC BY 4.0",
  "source": "https://polyhelper.ai/trends/api/v1/",
- "generated_at": "2026-12-29T15:34:43Z",
+ "generated_at": "2026-12-29T16:11:38Z",
  "data_through_session": "2026-12-28",
  "history_start": "2026-10-16",
  "runs": 75,
@@ -435,9 +435,9 @@
   "council_pct": -0.2
  },
  "chain": {
-  "lines": 3020,
-  "head_link": "562dd1824a1294ed9530bdb9ff182ae3c7cdeabec5972d36efaf88f868b5df8a",
-  "book_sha256": "b3a33c253b79dcee443b4063d7d9edd33a13311b843264cc9b5ab941459cdcd6"
+  "lines": 3027,
+  "head_link": "d44734f128578f8dda8fcf2c877216c9819a0e144d173a12d6219a983483a3f9",
+  "book_sha256": "7d8876039ab70b78afa07c244ff437237ac9ba0f24de92d8ff162abb10a843c2"
  },
  "poly": [
   {
@@ -530,19 +530,43 @@
   "top": [
    [
     "OpenAI",
-    87
+    86
    ],
    [
     "Google",
-    12
+    13
    ],
    [
-    "Anthropic",
-    0
+    "xAI",
+    1
    ]
   ],
   "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-  "volume": 10532301
+  "volume": 10552305
+ },
+ "team": {
+  "best": {
+   "seat": "deepseek",
+   "name": "DeepSeek",
+   "brier": 0.2439,
+   "n": 380
+  },
+  "equal": {
+   "brier": 0.2486,
+   "n": 505,
+   "single": 0.2521
+  },
+  "weighted": {
+   "brier": 0.2486,
+   "n": 505
+  },
+  "adds": {
+   "seat": "wenxin",
+   "name": "ERNIE",
+   "with": 0.2487,
+   "without": 0.2503,
+   "n": 457
+  }
  },
  "rows": [
   {
