@@ -405,12 +405,12 @@
   "right_pct": 53.1,
   "portfolio_pct": -5.642,
   "vs_sp500_pp": -2.283,
-  "crowd_bss": -0.1386
+  "crowd_bss": -0.1318
  },
  "crowd": {
-  "right_pct": 68.3,
-  "council_right_pct": 70.8,
-  "n": 120,
+  "right_pct": 68.0,
+  "council_right_pct": 70.5,
+  "n": 122,
   "venues": "Polymarket",
   "brier": 0.185476,
   "council_brier_same": 0.213791,
@@ -525,11 +525,11 @@
   "top": [
    [
     "OpenAI",
-    89
+    83
    ],
    [
     "Google",
-    9
+    12
    ],
    [
     "Anthropic",
@@ -537,7 +537,7 @@
    ]
   ],
   "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-  "volume": 10180145
+  "volume": 10234535
  },
  "rows": [
   {
@@ -577,8 +577,8 @@
    "right_pct": 52.2,
    "hits": 256,
    "brier": 0.2497,
-   "crowd_bss": -0.1041,
-   "crowd_n": 103,
+   "crowd_bss": -0.0933,
+   "crowd_n": 105,
    "portfolio_pct": -4.714,
    "vs_sp500_pp": -1.355,
    "week_pf_pct": -0.23,
@@ -609,8 +609,8 @@
    "right_pct": 56.4,
    "hits": 239,
    "brier": 0.2465,
-   "crowd_bss": -0.1103,
-   "crowd_n": 93,
+   "crowd_bss": -0.1017,
+   "crowd_n": 95,
    "portfolio_pct": -4.788,
    "vs_sp500_pp": -1.429,
    "week_pf_pct": 0.59,
@@ -641,8 +641,8 @@
    "right_pct": 52.2,
    "hits": 59,
    "brier": 0.2532,
-   "crowd_bss": -0.5216,
-   "crowd_n": 16,
+   "crowd_bss": -0.4385,
+   "crowd_n": 18,
    "portfolio_pct": 0.463,
    "vs_sp500_pp": -1.527,
    "week_pf_pct": 0.7,
@@ -669,8 +669,8 @@
    "right_pct": 55.0,
    "hits": 243,
    "brier": 0.2469,
-   "crowd_bss": -0.0601,
-   "crowd_n": 116,
+   "crowd_bss": -0.0504,
+   "crowd_n": 118,
    "portfolio_pct": -5.514,
    "vs_sp500_pp": -2.155,
    "week_pf_pct": 0.56,
@@ -696,8 +696,8 @@
    "right_pct": 51.2,
    "hits": 229,
    "brier": 0.2521,
-   "crowd_bss": -0.1593,
-   "crowd_n": 92,
+   "crowd_bss": -0.155,
+   "crowd_n": 94,
    "portfolio_pct": -6.106,
    "vs_sp500_pp": -2.747,
    "week_pf_pct": 0.24,
@@ -723,8 +723,8 @@
    "right_pct": 48.6,
    "hits": 230,
    "brier": 0.251,
-   "crowd_bss": -0.133,
-   "crowd_n": 103,
+   "crowd_bss": -0.1293,
+   "crowd_n": 105,
    "portfolio_pct": -6.13,
    "vs_sp500_pp": -2.771,
    "week_pf_pct": -0.03,
@@ -814,8 +814,8 @@
    "right_pct": 50.6,
    "hits": 196,
    "brier": 0.2615,
-   "crowd_bss": -0.1828,
-   "crowd_n": 95,
+   "crowd_bss": -0.1736,
+   "crowd_n": 97,
    "portfolio_pct": -7.986,
    "vs_sp500_pp": -4.627,
    "week_pf_pct": -0.18,
@@ -841,8 +841,8 @@
    "right_pct": 52.5,
    "hits": 207,
    "brier": 0.2503,
-   "crowd_bss": -0.1898,
-   "crowd_n": 88,
+   "crowd_bss": -0.1756,
+   "crowd_n": 90,
    "portfolio_pct": -8.278,
    "vs_sp500_pp": -4.919,
    "week_pf_pct": -0.21,
@@ -868,8 +868,8 @@
    "right_pct": 55.5,
    "hits": 281,
    "brier": 0.2447,
-   "crowd_bss": -0.1151,
-   "crowd_n": 114,
+   "crowd_bss": -0.1072,
+   "crowd_n": 116,
    "portfolio_pct": -8.705,
    "vs_sp500_pp": -5.346,
    "week_pf_pct": 0.3,
