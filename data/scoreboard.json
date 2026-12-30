@@ -3,16 +3,21 @@
  "kind": "ai-vs-market-scoreboard",
  "license": "CC BY 4.0",
  "source": "https://polyhelper.ai/trends/api/v1/",
- "generated_at": "2026-12-29T19:25:12Z",
- "data_through_session": "2026-12-28",
+ "generated_at": "2026-12-30T17:52:47Z",
+ "data_through_session": "2026-12-29",
  "history_start": "2026-10-16",
- "runs": 75,
- "scored_sessions": 48,
+ "runs": 76,
+ "scored_sessions": 49,
  "sessions": {
-  "k": 48,
-  "n": 49
+  "k": 49,
+  "n": 50
  },
  "issues": {
+  "2026-12-29": {
+   "from": "2026-12-29T11:54:28Z",
+   "to": "2026-12-29T12:06:50Z",
+   "scored": true
+  },
   "2026-12-28": {
    "from": "2026-12-28T11:48:03Z",
    "to": "2026-12-28T11:54:39Z",
@@ -253,9 +258,9 @@
    "to": "2026-10-20T03:15:33Z",
    "scored": true
   },
-  "2026-12-29": {
-   "from": "2026-12-29T11:54:28Z",
-   "to": "2026-12-29T12:06:50Z",
+  "2026-12-30": {
+   "from": "2026-12-30T11:51:59Z",
+   "to": "2026-12-30T16:46:11Z",
    "scored": null
   },
   "2026-12-27": {
@@ -390,84 +395,112 @@
   }
  },
  "portfolio_from": "2026-10-19",
- "portfolio_to": "2026-12-28",
- "sp500_pct": -3.574,
+ "portfolio_to": "2026-12-29",
+ "sp500_pct": -3.875,
  "mix6040": {
-  "portfolio_pct": -1.526,
-  "vs_sp500_pp": 2.048
+  "portfolio_pct": -1.803,
+  "vs_sp500_pp": 2.072
  },
  "cash": {
-  "portfolio_pct": 0.812,
-  "vs_sp500_pp": 4.386
+  "portfolio_pct": 0.824,
+  "vs_sp500_pp": 4.699
  },
  "coin": {
   "brier": 0.25,
   "right_pct": 50.0,
-  "portfolio_pct": -11.51
+  "portfolio_pct": -12.36
  },
  "council": {
-  "brier": 0.2489,
-  "right_pct": 52.2,
-  "portfolio_pct": -5.828,
-  "vs_sp500_pp": -2.254,
-  "crowd_bss": -0.1318
+  "brier": 0.2488,
+  "right_pct": 52.3,
+  "portfolio_pct": -6.107,
+  "vs_sp500_pp": -2.232,
+  "crowd_bss": -0.123
  },
  "crowd": {
-  "right_pct": 68.0,
-  "council_right_pct": 70.5,
-  "n": 122,
+  "right_pct": 67.2,
+  "council_right_pct": 69.6,
+  "n": 125,
   "venues": "Polymarket",
-  "brier": 0.186425,
-  "council_brier_same": 0.21361,
-  "brier_n": 135
+  "brier": 0.188562,
+  "council_brier_same": 0.214361,
+  "brier_n": 138
  },
  "headline": {
   "beat": 0,
   "of": 14,
   "leader": "stepfun",
   "leader_name": "StepFun",
-  "leader_pp": -0.653
+  "leader_pp": -0.624
  },
  "week": {
   "from": "2026-12-28",
   "to": "2027-01-01",
-  "sp500_pct": -0.22,
-  "council_pct": -0.2
+  "sp500_pct": -0.53,
+  "council_pct": -0.49
  },
  "chain": {
-  "lines": 3027,
-  "head_link": "d44734f128578f8dda8fcf2c877216c9819a0e144d173a12d6219a983483a3f9",
-  "book_sha256": "7d8876039ab70b78afa07c244ff437237ac9ba0f24de92d8ff162abb10a843c2"
+  "lines": 3056,
+  "head_link": "3e264b0ca4b1745064d21320e6e59d111bc62178731d4486f9847db61656ca92",
+  "book_sha256": "63da91c2eb3a86b903f3823b9fe517a8b2202c511b6ec045628ac62a04dd44b4"
  },
  "poly": [
   {
    "key": "poly_best",
    "name": "Poly Best",
    "since": "2026-12-18",
-   "n": 72,
-   "hits": 37,
-   "waiting": 14,
-   "right_pct": 51.4,
-   "brier": 0.253
+   "n": 92,
+   "hits": 46,
+   "waiting": 16,
+   "right_pct": 50.0,
+   "brier": 0.252
   }
  ],
  "poly_same": {
-  "n": 73,
+  "n": 93,
   "since": "2026-12-18",
-  "through": "2026-12-28",
-  "best": 0.253,
-  "consensus": 0.2565,
+  "through": "2026-12-29",
+  "best": 0.252,
+  "consensus": 0.2544,
   "coin": 0.25,
   "market": {
-   "n": 8,
+   "n": 11,
    "assets": [
+    "DXY",
     "GOLD",
     "WTI"
    ],
-   "best": 0.2398,
-   "consensus": 0.2981,
-   "market": 0.4481,
+   "best": 0.2461,
+   "consensus": 0.2845,
+   "market": 0.4036,
    "cards": [
+    {
+     "session": "2026-12-29",
+     "asset": "WTI",
+     "best": 0.5133,
+     "market": 0.5656,
+     "up": 0,
+     "brier_best": 0.2635,
+     "brier_market": 0.3199
+    },
+    {
+     "session": "2026-12-29",
+     "asset": "GOLD",
+     "best": 0.5367,
+     "market": 0.4219,
+     "up": 0,
+     "brier_best": 0.288,
+     "brier_market": 0.178
+    },
+    {
+     "session": "2026-12-29",
+     "asset": "DXY",
+     "best": 0.5133,
+     "market": 0.4031,
+     "up": 1,
+     "brier_best": 0.2368,
+     "brier_market": 0.3563
+    },
     {
      "session": "2026-12-28",
      "asset": "WTI",
@@ -494,36 +527,9 @@
      "up": 1,
      "brier_best": 0.2209,
      "brier_market": 0.2564
-    },
-    {
-     "session": "2026-12-22",
-     "asset": "WTI",
-     "best": 0.53,
-     "market": 0.8371,
-     "up": 1,
-     "brier_best": 0.2209,
-     "brier_market": 0.0265
-    },
-    {
-     "session": "2026-12-22",
-     "asset": "GOLD",
-     "best": 0.5067,
-     "market": 0.1888,
-     "up": 1,
-     "brier_best": 0.2434,
-     "brier_market": 0.658
-    },
-    {
-     "session": "2026-12-21",
-     "asset": "GOLD",
-     "best": 0.45,
-     "market": 0.2955,
-     "up": 0,
-     "brier_best": 0.2025,
-     "brier_market": 0.0873
     }
    ],
-   "super": 0.4227
+   "super": 0.3843
   }
  },
  "best_market": {
@@ -542,7 +548,7 @@
    ]
   ],
   "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-  "volume": 10745667
+  "volume": 10971763
  },
  "team": {
   "best": {
@@ -552,27 +558,27 @@
    "n": 380
   },
   "equal": {
-   "brier": 0.2486,
-   "n": 505,
-   "single": 0.2521
+   "brier": 0.2485,
+   "n": 516,
+   "single": 0.252
   },
   "weighted": {
-   "brier": 0.2486,
-   "n": 505
+   "brier": 0.2485,
+   "n": 516
   },
   "adds": {
    "seat": "wenxin",
    "name": "ERNIE",
-   "with": 0.2487,
-   "without": 0.2503,
-   "n": 457
+   "with": 0.249,
+   "without": 0.2502,
+   "n": 466
   }
  },
  "rows": [
   {
    "seat": "stepfun",
    "name": "StepFun",
-   "model": "Step 5 Preview",
+   "model": "Step 3.7 Flash",
    "side": "CN",
    "since": "2026-10-19",
    "n": 414,
@@ -581,9 +587,9 @@
    "brier": 0.2469,
    "crowd_bss": -0.1743,
    "crowd_n": 97,
-   "portfolio_pct": -4.227,
-   "vs_sp500_pp": -0.653,
-   "week_pf_pct": -0.18,
+   "portfolio_pct": -4.499,
+   "vs_sp500_pp": -0.624,
+   "week_pf_pct": -0.47,
    "week_hits": 0,
    "week_n": 0,
    "group": "main",
@@ -602,23 +608,23 @@
    "model": "GLM-5.3",
    "side": "CN",
    "since": "2026-10-21",
-   "n": 436,
-   "right_pct": 56.0,
-   "hits": 244,
-   "brier": 0.2472,
-   "crowd_bss": -0.1017,
-   "crowd_n": 95,
-   "portfolio_pct": -5.028,
-   "vs_sp500_pp": -1.454,
-   "week_pf_pct": -0.25,
-   "week_hits": 5,
-   "week_n": 12,
+   "n": 448,
+   "right_pct": 55.1,
+   "hits": 247,
+   "brier": 0.2477,
+   "crowd_bss": -0.0914,
+   "crowd_n": 98,
+   "portfolio_pct": -5.378,
+   "vs_sp500_pp": -1.503,
+   "week_pf_pct": -0.62,
+   "week_hits": 8,
+   "week_n": 24,
    "group": "main",
    "versions": [
     {
      "model": "GLM-5.3",
-     "hits": 160,
-     "n": 300
+     "hits": 163,
+     "n": 312
     },
     {
      "model": "GLM-5.3-Flash",
@@ -634,17 +640,17 @@
    "model": "GPT-6",
    "side": "US",
    "since": "2026-10-19",
-   "n": 502,
+   "n": 514,
    "right_pct": 51.8,
-   "hits": 260,
+   "hits": 266,
    "brier": 0.2514,
-   "crowd_bss": -0.0933,
-   "crowd_n": 105,
-   "portfolio_pct": -5.039,
-   "vs_sp500_pp": -1.465,
-   "week_pf_pct": -0.34,
-   "week_hits": 4,
-   "week_n": 12,
+   "crowd_bss": -0.0929,
+   "crowd_n": 108,
+   "portfolio_pct": -5.418,
+   "vs_sp500_pp": -1.543,
+   "week_pf_pct": -0.74,
+   "week_hits": 10,
+   "week_n": 24,
    "group": "main",
    "versions": [
     {
@@ -654,8 +660,8 @@
     },
     {
      "model": "GPT-6",
-     "hits": 103,
-     "n": 207
+     "hits": 109,
+     "n": 219
     }
    ],
    "late": false
@@ -663,7 +669,7 @@
   {
    "seat": "lechat",
    "name": "Mistral",
-   "model": "Mistral Large 4 or Medium 3.5",
+   "model": "Mistral",
    "side": "EU",
    "since": "2026-12-07",
    "n": 124,
@@ -672,21 +678,21 @@
    "brier": 0.2595,
    "crowd_bss": -0.4385,
    "crowd_n": 18,
-   "portfolio_pct": 0.199,
-   "vs_sp500_pp": -1.564,
-   "week_pf_pct": -0.26,
+   "portfolio_pct": -0.384,
+   "vs_sp500_pp": -1.83,
+   "week_pf_pct": -0.84,
    "week_hits": 1,
    "week_n": 11,
    "group": "main",
    "versions": [
     {
-     "model": "Mistral Large 4 or Medium 3.5",
+     "model": "Mistral",
      "hits": 60,
      "n": 124
     }
    ],
    "late": true,
-   "sp500_own_pct": 1.763
+   "sp500_own_pct": 1.446
   },
   {
    "seat": "claude",
@@ -694,50 +700,23 @@
    "model": "Claude Opus 5.5",
    "side": "US",
    "since": "2026-10-19",
-   "n": 454,
-   "right_pct": 55.1,
-   "hits": 250,
+   "n": 464,
+   "right_pct": 55.0,
+   "hits": 255,
    "brier": 0.2468,
-   "crowd_bss": -0.0504,
-   "crowd_n": 118,
-   "portfolio_pct": -5.648,
-   "vs_sp500_pp": -2.074,
-   "week_pf_pct": -0.14,
-   "week_hits": 7,
-   "week_n": 12,
+   "crowd_bss": -0.0487,
+   "crowd_n": 121,
+   "portfolio_pct": -5.915,
+   "vs_sp500_pp": -2.04,
+   "week_pf_pct": -0.43,
+   "week_hits": 12,
+   "week_n": 22,
    "group": "main",
    "versions": [
     {
      "model": "Claude Opus 5.5",
-     "hits": 250,
-     "n": 454
-    }
-   ],
-   "late": false
-  },
-  {
-   "seat": "kimi",
-   "name": "Kimi",
-   "model": "Kimi K3",
-   "side": "CN",
-   "since": "2026-10-19",
-   "n": 458,
-   "right_pct": 50.4,
-   "hits": 231,
-   "brier": 0.2535,
-   "crowd_bss": -0.155,
-   "crowd_n": 94,
-   "portfolio_pct": -6.253,
-   "vs_sp500_pp": -2.679,
-   "week_pf_pct": -0.16,
-   "week_hits": 2,
-   "week_n": 11,
-   "group": "main",
-   "versions": [
-    {
-     "model": "Kimi K3",
-     "hits": 231,
-     "n": 458
+     "hits": 255,
+     "n": 464
     }
    ],
    "late": false
@@ -748,23 +727,23 @@
    "model": "Gemini 4 Argon",
    "side": "US",
    "since": "2026-10-19",
-   "n": 485,
-   "right_pct": 48.5,
-   "hits": 235,
-   "brier": 0.2516,
-   "crowd_bss": -0.1293,
-   "crowd_n": 105,
-   "portfolio_pct": -6.348,
-   "vs_sp500_pp": -2.774,
-   "week_pf_pct": -0.23,
-   "week_hits": 5,
-   "week_n": 12,
+   "n": 497,
+   "right_pct": 48.7,
+   "hits": 242,
+   "brier": 0.2512,
+   "crowd_bss": -0.119,
+   "crowd_n": 108,
+   "portfolio_pct": -6.657,
+   "vs_sp500_pp": -2.782,
+   "week_pf_pct": -0.56,
+   "week_hits": 12,
+   "week_n": 24,
    "group": "main",
    "versions": [
     {
      "model": "Gemini 4 Argon",
-     "hits": 205,
-     "n": 430
+     "hits": 212,
+     "n": 442
     },
     {
      "model": "Gemini 3.8 Flash",
@@ -775,33 +754,28 @@
    "late": false
   },
   {
-   "seat": "wenxin",
-   "name": "ERNIE",
-   "model": "ERNIE 5.1",
+   "seat": "kimi",
+   "name": "Kimi",
+   "model": "Kimi K3",
    "side": "CN",
    "since": "2026-10-19",
-   "n": 317,
-   "right_pct": 49.5,
-   "hits": 157,
-   "brier": 0.263,
-   "crowd_bss": -0.5217,
-   "crowd_n": 35,
-   "portfolio_pct": -7.844,
-   "vs_sp500_pp": -4.27,
-   "week_pf_pct": -0.01,
-   "week_hits": 0,
-   "week_n": 0,
+   "n": 466,
+   "right_pct": 50.6,
+   "hits": 236,
+   "brier": 0.2535,
+   "crowd_bss": -0.1362,
+   "crowd_n": 97,
+   "portfolio_pct": -6.666,
+   "vs_sp500_pp": -2.791,
+   "week_pf_pct": -0.6,
+   "week_hits": 7,
+   "week_n": 19,
    "group": "main",
    "versions": [
     {
-     "model": "ERNIE 5.1",
-     "hits": 142,
-     "n": 285
-    },
-    {
-     "model": "ERNIE",
-     "hits": 15,
-     "n": 32
+     "model": "Kimi K3",
+     "hits": 236,
+     "n": 466
     }
    ],
    "late": false
@@ -818,9 +792,9 @@
    "brier": 0.2571,
    "crowd_bss": -0.1698,
    "crowd_n": 82,
-   "portfolio_pct": -8.049,
-   "vs_sp500_pp": -4.475,
-   "week_pf_pct": -0.34,
+   "portfolio_pct": -8.449,
+   "vs_sp500_pp": -4.574,
+   "week_pf_pct": -0.78,
    "week_hits": 0,
    "week_n": 0,
    "group": "main",
@@ -839,23 +813,55 @@
    "model": "Qwen3.8-Max",
    "side": "CN",
    "since": "2026-10-26",
-   "n": 397,
+   "n": 409,
    "right_pct": 49.9,
-   "hits": 198,
-   "brier": 0.2632,
-   "crowd_bss": -0.1736,
-   "crowd_n": 97,
-   "portfolio_pct": -8.258,
-   "vs_sp500_pp": -4.684,
-   "week_pf_pct": -0.3,
-   "week_hits": 2,
-   "week_n": 10,
+   "hits": 204,
+   "brier": 0.2628,
+   "crowd_bss": -0.1517,
+   "crowd_n": 100,
+   "portfolio_pct": -8.668,
+   "vs_sp500_pp": -4.793,
+   "week_pf_pct": -0.74,
+   "week_hits": 8,
+   "week_n": 22,
    "group": "main",
    "versions": [
     {
      "model": "Qwen3.8-Max",
-     "hits": 198,
-     "n": 397
+     "hits": 204,
+     "n": 409
+    }
+   ],
+   "late": false
+  },
+  {
+   "seat": "wenxin",
+   "name": "ERNIE",
+   "model": "ERNIE 5.1",
+   "side": "CN",
+   "since": "2026-10-19",
+   "n": 317,
+   "right_pct": 49.5,
+   "hits": 157,
+   "brier": 0.263,
+   "crowd_bss": -0.5217,
+   "crowd_n": 35,
+   "portfolio_pct": -8.707,
+   "vs_sp500_pp": -4.832,
+   "week_pf_pct": -0.94,
+   "week_hits": 0,
+   "week_n": 0,
+   "group": "main",
+   "versions": [
+    {
+     "model": "ERNIE 5.1",
+     "hits": 142,
+     "n": 285
+    },
+    {
+     "model": "ERNIE",
+     "hits": 15,
+     "n": 32
     }
    ],
    "late": false
@@ -872,9 +878,9 @@
    "brier": 0.2522,
    "crowd_bss": -0.1756,
    "crowd_n": 90,
-   "portfolio_pct": -8.455,
-   "vs_sp500_pp": -4.881,
-   "week_pf_pct": -0.19,
+   "portfolio_pct": -8.778,
+   "vs_sp500_pp": -4.903,
+   "week_pf_pct": -0.55,
    "week_hits": 3,
    "week_n": 12,
    "group": "main",
@@ -893,23 +899,23 @@
    "model": "Grok 4.7",
    "side": "US",
    "since": "2026-10-19",
-   "n": 518,
-   "right_pct": 55.2,
-   "hits": 286,
+   "n": 530,
+   "right_pct": 55.3,
+   "hits": 293,
    "brier": 0.2451,
-   "crowd_bss": -0.1072,
-   "crowd_n": 116,
-   "portfolio_pct": -8.847,
-   "vs_sp500_pp": -5.273,
-   "week_pf_pct": -0.16,
-   "week_hits": 5,
-   "week_n": 12,
+   "crowd_bss": -0.0972,
+   "crowd_n": 119,
+   "portfolio_pct": -9.073,
+   "vs_sp500_pp": -5.198,
+   "week_pf_pct": -0.4,
+   "week_hits": 12,
+   "week_n": 24,
    "group": "main",
    "versions": [
     {
      "model": "Grok 4.7",
-     "hits": 286,
-     "n": 518
+     "hits": 293,
+     "n": 530
     }
    ],
    "late": false
@@ -926,9 +932,9 @@
    "brier": 0.2555,
    "crowd_bss": -0.4339,
    "crowd_n": 61,
-   "portfolio_pct": -9.403,
-   "vs_sp500_pp": -5.829,
-   "week_pf_pct": -0.33,
+   "portfolio_pct": -10.124,
+   "vs_sp500_pp": -6.249,
+   "week_pf_pct": -1.13,
    "week_hits": 0,
    "week_n": 0,
    "group": "main",
@@ -953,9 +959,9 @@
    "brier": 0.2439,
    "crowd_bss": -0.1745,
    "crowd_n": 88,
-   "portfolio_pct": -9.635,
-   "vs_sp500_pp": -6.061,
-   "week_pf_pct": -0.29,
+   "portfolio_pct": -10.178,
+   "vs_sp500_pp": -6.303,
+   "week_pf_pct": -0.89,
    "week_hits": 0,
    "week_n": 0,
    "group": "main",
@@ -974,28 +980,97 @@
    "model": "Amazon Nova",
    "side": "US",
    "since": "2026-10-27",
-   "n": 388,
-   "right_pct": 49.5,
-   "hits": 192,
-   "brier": 0.262,
-   "crowd_bss": -0.4124,
-   "crowd_n": 48,
-   "portfolio_pct": -11.177,
-   "vs_sp500_pp": -7.603,
-   "week_pf_pct": -0.31,
-   "week_hits": 5,
-   "week_n": 6,
+   "n": 396,
+   "right_pct": 49.2,
+   "hits": 195,
+   "brier": 0.2616,
+   "crowd_bss": -0.3782,
+   "crowd_n": 51,
+   "portfolio_pct": -11.933,
+   "vs_sp500_pp": -8.058,
+   "week_pf_pct": -1.16,
+   "week_hits": 8,
+   "week_n": 14,
    "group": "main",
    "versions": [
     {
      "model": "Amazon Nova",
-     "hits": 192,
-     "n": 388
+     "hits": 195,
+     "n": 396
     }
    ],
    "late": false
   }
  ],
  "hf_url": null,
+ "same_q": {
+  "horizon": "1d",
+  "n": 382,
+  "sessions": 37,
+  "from": "2026-10-21",
+  "to": "2026-12-29",
+  "best_past": {
+   "brier": 0.2564,
+   "picks": {
+    "grok": 114,
+    "nova": 94,
+    "meta": 61,
+    "zai": 50,
+    "qwen": 33,
+    "deepseek": 30
+   },
+   "last": "grok"
+  },
+  "council": {
+   "brier": 0.2462
+  },
+  "council_coerr": {
+   "brier": 0.2463,
+   "n_fit": 206,
+   "minus_council": 0.0001,
+   "ci": [
+    -0.0003,
+    0.0004
+   ]
+  },
+  "hindsight": {
+   "seat": "grok",
+   "n": 381,
+   "brier": 0.2396,
+   "council": 0.2461,
+   "minus_council": -0.0065,
+   "ci": [
+    -0.0137,
+    0.001
+   ]
+  },
+  "one_minus_council": 0.0102,
+  "ci": [
+   -0.0019,
+   0.0259
+  ],
+  "clear": false,
+  "need": 703,
+  "council_wins_sessions": 17,
+  "shared_errors": {
+   "rho": 0.389,
+   "pairs": 105,
+   "answering": 10.4,
+   "together_pct": 67.9,
+   "miss_pct": 47.8,
+   "n_eff": 2.2
+  },
+  "after": {
+   "n": 0,
+   "need": 703
+  },
+  "rules": {
+   "min_hist": 20,
+   "min_pair": 20,
+   "shrink": 0.5,
+   "resamples": 2000,
+   "seed": 20261230
+  }
+ },
  "rule": "engine/ai_vs_sp500.py: n = AIs in the whole period since portfolio_from; k = those ahead of the S&P 500; a later entrant is compared on its own dates"
 }
