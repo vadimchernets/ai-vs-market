@@ -3,16 +3,21 @@
  "kind": "ai-vs-market-scoreboard",
  "license": "CC BY 4.0",
  "source": "https://polyhelper.ai/trends/api/v1/",
- "generated_at": "2026-12-30T19:09:21Z",
- "data_through_session": "2026-12-29",
+ "generated_at": "2026-12-31T09:28:52Z",
+ "data_through_session": "2026-12-30",
  "history_start": "2026-10-16",
  "runs": 76,
- "scored_sessions": 49,
+ "scored_sessions": 50,
  "sessions": {
-  "k": 49,
-  "n": 50
+  "k": 50,
+  "n": 51
  },
  "issues": {
+  "2026-12-30": {
+   "from": "2026-12-30T11:51:59Z",
+   "to": "2026-12-30T16:46:11Z",
+   "scored": true
+  },
   "2026-12-29": {
    "from": "2026-12-29T11:54:28Z",
    "to": "2026-12-29T12:06:50Z",
@@ -258,11 +263,6 @@
    "to": "2026-10-20T03:15:33Z",
    "scored": true
   },
-  "2026-12-30": {
-   "from": "2026-12-30T11:51:59Z",
-   "to": "2026-12-30T16:46:11Z",
-   "scored": null
-  },
   "2026-12-27": {
    "from": "2026-12-27T22:20:50Z",
    "to": "2026-12-28T00:23:20Z",
@@ -395,26 +395,26 @@
   }
  },
  "portfolio_from": "2026-10-19",
- "portfolio_to": "2026-12-29",
- "sp500_pct": -3.875,
+ "portfolio_to": "2026-12-30",
+ "sp500_pct": -4.741,
  "mix6040": {
-  "portfolio_pct": -1.803,
-  "vs_sp500_pp": 2.072
+  "portfolio_pct": -2.323,
+  "vs_sp500_pp": 2.418
  },
  "cash": {
-  "portfolio_pct": 0.824,
-  "vs_sp500_pp": 4.699
+  "portfolio_pct": 0.836,
+  "vs_sp500_pp": 5.577
  },
  "coin": {
   "brier": 0.25,
   "right_pct": 50.0,
-  "portfolio_pct": -12.36
+  "portfolio_pct": -12.91
  },
  "council": {
   "brier": 0.2488,
   "right_pct": 52.3,
-  "portfolio_pct": -6.107,
-  "vs_sp500_pp": -2.232,
+  "portfolio_pct": -6.343,
+  "vs_sp500_pp": -1.602,
   "crowd_bss": -0.123
  },
  "crowd": {
@@ -431,37 +431,37 @@
   "of": 14,
   "leader": "stepfun",
   "leader_name": "StepFun",
-  "leader_pp": -0.624
+  "leader_pp": -0.111
  },
  "week": {
   "from": "2026-12-28",
   "to": "2027-01-01",
-  "sp500_pct": -0.53,
-  "council_pct": -0.49
+  "sp500_pct": -1.43,
+  "council_pct": -0.74
  },
  "chain": {
-  "lines": 3056,
-  "head_link": "3e264b0ca4b1745064d21320e6e59d111bc62178731d4486f9847db61656ca92",
-  "book_sha256": "63da91c2eb3a86b903f3823b9fe517a8b2202c511b6ec045628ac62a04dd44b4"
+  "lines": 3083,
+  "head_link": "018e4bfb17b69faf9dff2edf3aa664b7658547abffa05c6130913268a5e49dc1",
+  "book_sha256": "61bd17980a96dd817fda1fb67ca32d5758ee0971ff8bea2b67af9315a3063684"
  },
  "poly": [
   {
    "key": "poly_best",
    "name": "Poly Best",
    "since": "2026-12-18",
-   "n": 92,
-   "hits": 46,
-   "waiting": 16,
-   "right_pct": 50.0,
-   "brier": 0.252
+   "n": 102,
+   "hits": 54,
+   "waiting": 17,
+   "right_pct": 52.9,
+   "brier": 0.2491
   }
  ],
  "poly_same": {
-  "n": 93,
+  "n": 103,
   "since": "2026-12-18",
   "through": "2026-12-29",
-  "best": 0.252,
-  "consensus": 0.2544,
+  "best": 0.2491,
+  "consensus": 0.2519,
   "coin": 0.25,
   "market": {
    "n": 11,
@@ -536,11 +536,11 @@
   "top": [
    [
     "OpenAI",
-    87
+    99
    ],
    [
     "Google",
-    13
+    1
    ],
    [
     "Anthropic",
@@ -548,14 +548,14 @@
    ]
   ],
   "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-  "volume": 10983212
+  "volume": 11285953
  },
  "team": {
   "best": {
    "seat": "deepseek",
    "name": "DeepSeek",
-   "brier": 0.2439,
-   "n": 380
+   "brier": 0.2443,
+   "n": 388
   },
   "equal": {
    "brier": 0.2485,
@@ -581,23 +581,28 @@
    "model": "Step 3.7 Flash",
    "side": "CN",
    "since": "2026-10-19",
-   "n": 414,
-   "right_pct": 56.5,
-   "hits": 234,
-   "brier": 0.2469,
+   "n": 422,
+   "right_pct": 56.2,
+   "hits": 237,
+   "brier": 0.2475,
    "crowd_bss": -0.1743,
    "crowd_n": 97,
-   "portfolio_pct": -4.499,
-   "vs_sp500_pp": -0.624,
-   "week_pf_pct": -0.47,
-   "week_hits": 0,
-   "week_n": 0,
+   "portfolio_pct": -4.852,
+   "vs_sp500_pp": -0.111,
+   "week_pf_pct": -0.83,
+   "week_hits": 3,
+   "week_n": 8,
    "group": "main",
    "versions": [
     {
      "model": "Step 5 Preview",
      "hits": 235,
      "n": 415
+    },
+    {
+     "model": "Step 3.7 Flash",
+     "hits": 3,
+     "n": 8
     }
    ],
    "late": false
@@ -608,23 +613,23 @@
    "model": "GLM-5.3",
    "side": "CN",
    "since": "2026-10-21",
-   "n": 448,
-   "right_pct": 55.1,
-   "hits": 247,
-   "brier": 0.2477,
+   "n": 456,
+   "right_pct": 54.8,
+   "hits": 250,
+   "brier": 0.248,
    "crowd_bss": -0.0914,
    "crowd_n": 98,
-   "portfolio_pct": -5.378,
-   "vs_sp500_pp": -1.503,
-   "week_pf_pct": -0.62,
-   "week_hits": 8,
-   "week_n": 24,
+   "portfolio_pct": -5.586,
+   "vs_sp500_pp": -0.845,
+   "week_pf_pct": -0.84,
+   "week_hits": 11,
+   "week_n": 32,
    "group": "main",
    "versions": [
     {
      "model": "GLM-5.3",
-     "hits": 163,
-     "n": 312
+     "hits": 166,
+     "n": 320
     },
     {
      "model": "GLM-5.3-Flash",
@@ -640,17 +645,17 @@
    "model": "GPT-6",
    "side": "US",
    "since": "2026-10-19",
-   "n": 514,
-   "right_pct": 51.8,
-   "hits": 266,
-   "brier": 0.2514,
+   "n": 522,
+   "right_pct": 51.3,
+   "hits": 268,
+   "brier": 0.2517,
    "crowd_bss": -0.0929,
    "crowd_n": 108,
-   "portfolio_pct": -5.418,
-   "vs_sp500_pp": -1.543,
-   "week_pf_pct": -0.74,
-   "week_hits": 10,
-   "week_n": 24,
+   "portfolio_pct": -5.792,
+   "vs_sp500_pp": -1.051,
+   "week_pf_pct": -1.13,
+   "week_hits": 12,
+   "week_n": 32,
    "group": "main",
    "versions": [
     {
@@ -660,8 +665,8 @@
     },
     {
      "model": "GPT-6",
-     "hits": 109,
-     "n": 219
+     "hits": 111,
+     "n": 227
     }
    ],
    "late": false
@@ -672,27 +677,27 @@
    "model": "Mistral",
    "side": "EU",
    "since": "2026-12-07",
-   "n": 124,
-   "right_pct": 48.4,
-   "hits": 60,
-   "brier": 0.2595,
+   "n": 132,
+   "right_pct": 47.7,
+   "hits": 63,
+   "brier": 0.2599,
    "crowd_bss": -0.4385,
    "crowd_n": 18,
-   "portfolio_pct": -0.384,
-   "vs_sp500_pp": -1.83,
-   "week_pf_pct": -0.84,
-   "week_hits": 1,
-   "week_n": 11,
+   "portfolio_pct": -0.821,
+   "vs_sp500_pp": -1.352,
+   "week_pf_pct": -1.28,
+   "week_hits": 4,
+   "week_n": 19,
    "group": "main",
    "versions": [
     {
      "model": "Mistral",
-     "hits": 60,
-     "n": 124
+     "hits": 63,
+     "n": 132
     }
    ],
    "late": true,
-   "sp500_own_pct": 1.446
+   "sp500_own_pct": 0.531
   },
   {
    "seat": "claude",
@@ -700,23 +705,23 @@
    "model": "Claude Opus 5.5",
    "side": "US",
    "since": "2026-10-19",
-   "n": 464,
-   "right_pct": 55.0,
-   "hits": 255,
+   "n": 470,
+   "right_pct": 55.1,
+   "hits": 259,
    "brier": 0.2468,
    "crowd_bss": -0.0487,
    "crowd_n": 121,
-   "portfolio_pct": -5.915,
-   "vs_sp500_pp": -2.04,
-   "week_pf_pct": -0.43,
-   "week_hits": 12,
-   "week_n": 22,
+   "portfolio_pct": -6.381,
+   "vs_sp500_pp": -1.64,
+   "week_pf_pct": -0.92,
+   "week_hits": 16,
+   "week_n": 28,
    "group": "main",
    "versions": [
     {
      "model": "Claude Opus 5.5",
-     "hits": 255,
-     "n": 464
+     "hits": 259,
+     "n": 470
     }
    ],
    "late": false
@@ -727,23 +732,23 @@
    "model": "Gemini 4 Argon",
    "side": "US",
    "since": "2026-10-19",
-   "n": 497,
-   "right_pct": 48.7,
-   "hits": 242,
-   "brier": 0.2512,
+   "n": 505,
+   "right_pct": 48.3,
+   "hits": 244,
+   "brier": 0.2514,
    "crowd_bss": -0.119,
    "crowd_n": 108,
-   "portfolio_pct": -6.657,
-   "vs_sp500_pp": -2.782,
-   "week_pf_pct": -0.56,
-   "week_hits": 12,
-   "week_n": 24,
+   "portfolio_pct": -6.869,
+   "vs_sp500_pp": -2.128,
+   "week_pf_pct": -0.79,
+   "week_hits": 14,
+   "week_n": 32,
    "group": "main",
    "versions": [
     {
      "model": "Gemini 4 Argon",
-     "hits": 212,
-     "n": 442
+     "hits": 214,
+     "n": 450
     },
     {
      "model": "Gemini 3.8 Flash",
@@ -759,23 +764,50 @@
    "model": "Kimi K3",
    "side": "CN",
    "since": "2026-10-19",
-   "n": 466,
-   "right_pct": 50.6,
-   "hits": 236,
+   "n": 473,
+   "right_pct": 50.3,
+   "hits": 238,
    "brier": 0.2535,
    "crowd_bss": -0.1362,
    "crowd_n": 97,
-   "portfolio_pct": -6.666,
-   "vs_sp500_pp": -2.791,
-   "week_pf_pct": -0.6,
-   "week_hits": 7,
-   "week_n": 19,
+   "portfolio_pct": -6.899,
+   "vs_sp500_pp": -2.158,
+   "week_pf_pct": -0.85,
+   "week_hits": 9,
+   "week_n": 26,
    "group": "main",
    "versions": [
     {
      "model": "Kimi K3",
-     "hits": 236,
-     "n": 466
+     "hits": 238,
+     "n": 473
+    }
+   ],
+   "late": false
+  },
+  {
+   "seat": "qwen",
+   "name": "Qwen",
+   "model": "Qwen3.8-Max",
+   "side": "CN",
+   "since": "2026-10-26",
+   "n": 415,
+   "right_pct": 50.1,
+   "hits": 208,
+   "brier": 0.2625,
+   "crowd_bss": -0.1517,
+   "crowd_n": 100,
+   "portfolio_pct": -8.656,
+   "vs_sp500_pp": -3.915,
+   "week_pf_pct": -0.73,
+   "week_hits": 12,
+   "week_n": 28,
+   "group": "main",
+   "versions": [
+    {
+     "model": "Qwen3.8-Max",
+     "hits": 208,
+     "n": 415
     }
    ],
    "late": false
@@ -792,9 +824,9 @@
    "brier": 0.2571,
    "crowd_bss": -0.1698,
    "crowd_n": 82,
-   "portfolio_pct": -8.449,
-   "vs_sp500_pp": -4.574,
-   "week_pf_pct": -0.78,
+   "portfolio_pct": -8.707,
+   "vs_sp500_pp": -3.966,
+   "week_pf_pct": -1.05,
    "week_hits": 0,
    "week_n": 0,
    "group": "main",
@@ -803,65 +835,6 @@
      "model": "MiMo-V2.6-Pro",
      "hits": 203,
      "n": 404
-    }
-   ],
-   "late": false
-  },
-  {
-   "seat": "qwen",
-   "name": "Qwen",
-   "model": "Qwen3.8-Max",
-   "side": "CN",
-   "since": "2026-10-26",
-   "n": 409,
-   "right_pct": 49.9,
-   "hits": 204,
-   "brier": 0.2628,
-   "crowd_bss": -0.1517,
-   "crowd_n": 100,
-   "portfolio_pct": -8.668,
-   "vs_sp500_pp": -4.793,
-   "week_pf_pct": -0.74,
-   "week_hits": 8,
-   "week_n": 22,
-   "group": "main",
-   "versions": [
-    {
-     "model": "Qwen3.8-Max",
-     "hits": 204,
-     "n": 409
-    }
-   ],
-   "late": false
-  },
-  {
-   "seat": "wenxin",
-   "name": "ERNIE",
-   "model": "ERNIE 5.1",
-   "side": "CN",
-   "since": "2026-10-19",
-   "n": 317,
-   "right_pct": 49.5,
-   "hits": 157,
-   "brier": 0.263,
-   "crowd_bss": -0.5217,
-   "crowd_n": 35,
-   "portfolio_pct": -8.707,
-   "vs_sp500_pp": -4.832,
-   "week_pf_pct": -0.94,
-   "week_hits": 0,
-   "week_n": 0,
-   "group": "main",
-   "versions": [
-    {
-     "model": "ERNIE 5.1",
-     "hits": 142,
-     "n": 285
-    },
-    {
-     "model": "ERNIE",
-     "hits": 15,
-     "n": 32
     }
    ],
    "late": false
@@ -878,9 +851,9 @@
    "brier": 0.2522,
    "crowd_bss": -0.1756,
    "crowd_n": 90,
-   "portfolio_pct": -8.778,
-   "vs_sp500_pp": -4.903,
-   "week_pf_pct": -0.55,
+   "portfolio_pct": -9.007,
+   "vs_sp500_pp": -4.266,
+   "week_pf_pct": -0.79,
    "week_hits": 3,
    "week_n": 12,
    "group": "main",
@@ -899,23 +872,55 @@
    "model": "Grok 4.7",
    "side": "US",
    "since": "2026-10-19",
-   "n": 530,
-   "right_pct": 55.3,
-   "hits": 293,
-   "brier": 0.2451,
+   "n": 537,
+   "right_pct": 55.1,
+   "hits": 296,
+   "brier": 0.2453,
    "crowd_bss": -0.0972,
    "crowd_n": 119,
-   "portfolio_pct": -9.073,
-   "vs_sp500_pp": -5.198,
-   "week_pf_pct": -0.4,
-   "week_hits": 12,
-   "week_n": 24,
+   "portfolio_pct": -9.463,
+   "vs_sp500_pp": -4.722,
+   "week_pf_pct": -0.83,
+   "week_hits": 15,
+   "week_n": 31,
    "group": "main",
    "versions": [
     {
      "model": "Grok 4.7",
-     "hits": 293,
-     "n": 530
+     "hits": 296,
+     "n": 537
+    }
+   ],
+   "late": false
+  },
+  {
+   "seat": "wenxin",
+   "name": "ERNIE",
+   "model": "ERNIE 5.1",
+   "side": "CN",
+   "since": "2026-10-19",
+   "n": 317,
+   "right_pct": 49.5,
+   "hits": 157,
+   "brier": 0.263,
+   "crowd_bss": -0.5217,
+   "crowd_n": 35,
+   "portfolio_pct": -9.509,
+   "vs_sp500_pp": -4.768,
+   "week_pf_pct": -1.81,
+   "week_hits": 0,
+   "week_n": 0,
+   "group": "main",
+   "versions": [
+    {
+     "model": "ERNIE 5.1",
+     "hits": 142,
+     "n": 285
+    },
+    {
+     "model": "ERNIE",
+     "hits": 15,
+     "n": 32
     }
    ],
    "late": false
@@ -932,9 +937,9 @@
    "brier": 0.2555,
    "crowd_bss": -0.4339,
    "crowd_n": 61,
-   "portfolio_pct": -10.124,
-   "vs_sp500_pp": -6.249,
-   "week_pf_pct": -1.13,
+   "portfolio_pct": -10.593,
+   "vs_sp500_pp": -5.852,
+   "week_pf_pct": -1.64,
    "week_hits": 0,
    "week_n": 0,
    "group": "main",
@@ -953,23 +958,23 @@
    "model": "DeepSeek V4.1",
    "side": "CN",
    "since": "2026-10-19",
-   "n": 354,
-   "right_pct": 53.7,
-   "hits": 190,
-   "brier": 0.2439,
+   "n": 362,
+   "right_pct": 53.0,
+   "hits": 192,
+   "brier": 0.2443,
    "crowd_bss": -0.1745,
    "crowd_n": 88,
-   "portfolio_pct": -10.178,
-   "vs_sp500_pp": -6.303,
-   "week_pf_pct": -0.89,
-   "week_hits": 0,
-   "week_n": 0,
+   "portfolio_pct": -10.719,
+   "vs_sp500_pp": -5.978,
+   "week_pf_pct": -1.49,
+   "week_hits": 2,
+   "week_n": 8,
    "group": "main",
    "versions": [
     {
      "model": "DeepSeek V4.1",
-     "hits": 190,
-     "n": 354
+     "hits": 192,
+     "n": 362
     }
    ],
    "late": false
@@ -980,23 +985,23 @@
    "model": "Amazon Nova",
    "side": "US",
    "since": "2026-10-27",
-   "n": 396,
-   "right_pct": 49.2,
-   "hits": 195,
-   "brier": 0.2616,
+   "n": 403,
+   "right_pct": 49.6,
+   "hits": 200,
+   "brier": 0.2605,
    "crowd_bss": -0.3782,
    "crowd_n": 51,
-   "portfolio_pct": -11.933,
-   "vs_sp500_pp": -8.058,
-   "week_pf_pct": -1.16,
-   "week_hits": 8,
-   "week_n": 14,
+   "portfolio_pct": -12.3,
+   "vs_sp500_pp": -7.559,
+   "week_pf_pct": -1.57,
+   "week_hits": 13,
+   "week_n": 21,
    "group": "main",
    "versions": [
     {
      "model": "Amazon Nova",
-     "hits": 195,
-     "n": 396
+     "hits": 200,
+     "n": 403
     }
    ],
    "late": false
